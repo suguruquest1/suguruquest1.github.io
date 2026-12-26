@@ -1,0 +1,1 @@
+# suguruquest1.github.io
