@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Suguru Quest</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://formcarry.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://formcarry.com https://ukrgxndkbqnexzgqzwsp.supabase.co; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="Le jeu de chiffres Suguru en couleurs : quatre niveaux, une grille du jour et des indices qui expliquent. Gratuit, sans pub, sans compte.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#7fd9d0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#06343c" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest?v=261226k"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226k"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226k">
+<link rel="manifest" href="manifest.webmanifest?v=261226l"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226l"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226l">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suguru Quest"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website"><meta property="og:title" content="Suguru Quest"><meta property="og:description" content="Le jeu de chiffres en couleurs. Gratuit, sans pub, sans compte."><meta property="og:url" content="https://suguruquest1.github.io/"><meta property="og:image" content="https://suguruquest1.github.io/images/apercu.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,7 +13,7 @@
 @font-face{font-family:Droit;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMoAA8AAAAABngAAALOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDKgcgGw4FQC4KbGPi2DCLmyuDTV8Hz0jbp4d4+O/od9+b+euCLat1PNt0o1W4LLBOBFmcFScSFgcyP9nlvw3ETarzIiLnoLlA7uLyqhQl6DJd8gUC8vbbkl0YWZjVBSWSZF2ejicZpJ7FpeQxdXH+D91MC7QNchZBqGtQQkuzoosOOAysgNY2qF+09QEf6NWbLwU5d/2tRzoBgTEghdAVAkMbPBBzfGouGKnQAgJDR0R0GZ+z29vqleBxVjWqwYM9BTV+ZyHok3VFgYsisQEb8sGExR1fj+kAXyZn5b2NqG94AAE5xG/YoSuEvsAagQ06l0TaSOghBUTOBwAkCtZ0Bdb0HAN9fYlzcc5aU+w41D7bBg23K7qKqiPE3wz0wBQTvABvAFRAEVIqssvG43Ed98fg6pPnQxzK/b2JRWfyCqNyRK6IvlsTsxj1hk0Tk1FnZmzioSjjuc01yaTmmeRnX66XRN+V6cQFlHNzwCzx4F8H4D8FhIbxzw8MCyhX++Xof/uX1lfmUfy8iuCBH66Mms/fDTUZ/MUt53p98P9D0mvpYXZ1cnX2dSnMt405f0W7ni1xbThvVrs8KslzCfxxjzse1cPjdFPUNIc3o0fdETFNiWDiuTj+PqddX9ECCMTTJAjNbK+wDP2MdMsf/JxMDwJ+b9LXYQVl0X1DV4LgIznl2Me8U4BgQUn3kCRuspU0v0Kg55AuCNgaeKQrmgHeQQTC0DtIUx9o2UGrgI47h0hXeFGNw8ZJxcA8cMTANNrUk5GQakRi0VgsUi4phJRHrRrWRK0WUouUqR4mh9ScW47SpJEUVq8BiVNvqZFGg2AUioSM09SkmkgNTJUfwzAJJUQMU4PTgEq+leCKlessZ0MkmihVqZcPqS2rcEskhkgAGiOEhFgjDFNqUIImEkSEFUikFtLMD58EUosVJECQWmUKoHf5qRyIikw0TKmWLtDoGQAAAA==) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 @font-face{font-family:Droit;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAL0AA8AAAAABmAAAAKdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDFAcgG/gEERWczwh+JNixkN9hNHig+WcPnked9r4ku47stD0ixAkQp2w3KwAW9Oy268lZ4xpuAAVTcL6brx1oFMhZBIknNJb2EliaFZ1doGFgBbS0DOam+t++2Dd3tYmP1DTrHMlLaQACRACAQhB8BAEs2cmJ1G/YvD0BBsA5AEAAS3FKorn70vebMnY4OYf3GT+SnDuAYqNeqet4oJaqzkAzH0d6UlY6YZiaDbes0xJ2U5eH+qcLMQnJCQiAqqYSQG40ghAgQHoEyI6aNGjweDGAQgDEqusAKEAD6dEIkB5DZSAgQAF1acBD5xpxz+FuuRuQAJUCH43BQxDnSAEgCYBkIA4sAQ4BAAYA0AgKhUali8WiyERBpJQZV+q1l9mvXtlkL75M1d7F9VTmPLGRhDnnprWhl0JEvEeikKlhexsHdrAd0emlL2TOy3DZc2Y/iyvKcut/XWek31FGl67UsUqNSj1HVmyXLuEGV707lirWoXfVmb+jEtkKFepZgZW/8tsCOTcW+kfDxI7DT+af3Xh2/svDw+j06Z78O37oCUrIXu/J202HDi0b1Mv6DxFPc5UrUPZuiaJ3ypa9U7TEXROh823JtO/J2kNPjh8CAAHk3IQM8Y+2V0r1/4HW/wC+1lo5H+Bv++V1GoJup78j+CgABP5J0+MoIncAgrG17k5DMXRWGtavCJBEATQAgpbFGItGTAw4CREULCehIuAyrjFuBHp05DbmC00MkWTUxZ5bWj0A5kMZ+kENsijLsA9cOGRfbLK/+4d1iZH7q2Ha1AGWFZBBXeeVLQh+SOY1X/6HKfx1RD9xPczqSmhuk9RCOKbOvJYg6uiCamiYgcQbouT4Xo2YVDeRt3jZ5P9uqzG++5ctw/o/Tu5b9Ilhc9tl) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 </style>
-<link rel="stylesheet" href="polices.css?v=261226k">
+<link rel="stylesheet" href="polices.css?v=261226l">
 <script>if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { document.documentElement.classList.add('intro'); setTimeout(() => document.documentElement.classList.remove('intro'), 6000); }</script>
 <style>
 :root{color-scheme:light;--p:#08303a;--sea:#7fd9d0;--deep:#5cc7c0;--ink:#08303a;--key:#f6fffd;--keyside:#3ba7a3;--on:#08303a;--onink:#f6fffd;--err:#a80036;--line:#d3ece8}
@@ -350,15 +350,16 @@ textarea::placeholder,#nick::placeholder{color:inherit;opacity:.68}.sub{display:
 <dialog id="end" aria-labelledby="et"><h2 id="et">Grille terminée</h2><p id="endt"></p><div id="gain"></div><div class="act"><button class="go" id="collect" style="flex:1 0 100%"></button><button class="go" id="again" style="flex:1 0 100%">Nouvelle grille</button><button class="no" id="endhome" style="flex:1">Accueil</button><button class="no" data-close style="flex:1">Voir la grille</button></div></dialog>
 <div id="bar" role="alert" hidden><p></p><button></button></div>
 <style>@media(max-width:350px){#home h1{font-size:18px}#home #daily b,#home #versus b{font-size:15px;-webkit-hyphens:auto;hyphens:auto}.seg button{font-size:13px}#tools .tool{font-size:11px;letter-spacing:-.02em}}</style>
-<script src="site.js?v=261226k"></script>
-<script src="engine.js?v=261226k"></script>
-<script src="grilles.js?v=261226k"></script>
-<script src="langues.js?v=261226k"></script>
+<script>window.NUAGE = {"u":"https://ukrgxndkbqnexzgqzwsp.supabase.co","k":"sb_publishable_Tw-AU-JO6Cd-9pHxuS609Q_qDGTQaM2"};</script>
+<script src="site.js?v=261226l"></script>
+<script src="engine.js?v=261226l"></script>
+<script src="grilles.js?v=261226l"></script>
+<script src="langues.js?v=261226l"></script>
 <script>
 {
 const $ = i => document.getElementById(i), KEY = 'tectonic-v2';
 // À changer à chaque mise à jour, et l'adresse qui reçoit les avis (vide : le joueur partage ou copie son message)
-const VERSION = '1.0 (261226k)', ADRESSE = 'suguruquest1@gmail.com';
+const VERSION = '1.0 (261226l)', ADRESSE = 'suguruquest1@gmail.com';
 const DIRECT = !!window.ENVOI_DIRECT; // l'app iPhone (FeedbackSender) et le site hébergé (site.js) savent envoyer l'avis eux-mêmes
 const SITE = !!window.SITE; // jeu servi à sa propre adresse, voir build_site.py
 // Dans l'app iPhone, la page parle au téléphone (sauvegarde, vibrations, partage) ; sur le web, APP est null
@@ -606,7 +607,7 @@ function merge(k, o) {
   const [a, b] = newer(o, m) ? [o, m] : [m, o];
   if (a.k === 'k' && b.k === 'k') { const c = union(a.c, b.c); items[k] = heap(c) > heap(a.c) ? { ...a, c, upd: stamp(a.upd) } : a; }
   else if (a.k === 'i' && b.k === 'i') items[k] = { ...a, ids: [...new Set([...a.ids, ...b.ids])].slice(0, 20) };
-  else if (a.k === 'd' && b.k === 'd') { const res = ranked([...a.res, ...b.res]); items[k] = res.length > a.res.length || b.q && !a.q ? { ...a, res, ...(a.q || b.q ? { q: 1 } : {}), upd: stamp(a.upd) } : a; }
+  else if (a.k === 'd' && b.k === 'd') { const res = ranked([...a.res, ...b.res]); items[k] = res.length > a.res.length || b.q && !a.q || b.v && !a.v ? { ...a, res, ...(a.q || b.q ? { q: 1 } : {}), ...(a.v || b.v ? { v: 1 } : {}), upd: stamp(a.upd) } : a; }
   else if (a.k === 'r' && b.k === 'r') { const cl = union(a.cl, b.cl), rk = a.rk ?? b.rk; items[k] = heap(cl) > heap(a.cl) || rk !== a.rk ? { ...a, cl, rk, upd: stamp(a.upd) } : a; }
   else if (a.k === 'g' && b.k === 'g' && strict(a) && b.sec > a.sec) items[k] = { ...b, upd: stamp(a.upd) }; // grille du jour : le chrono le plus avancé fait foi
   else items[k] = a;
@@ -636,7 +637,7 @@ function clean(o) {
   if (o.k === 'k') return { ...b, c: takes(o.c) };
   if (o.k === 't') return b;
   if (o.k === 'i') { const l = (Array.isArray(o.ids) ? o.ids : []).filter(v => ID6.test(v)); return l.length ? { ...b, ids: [...new Set(l)].slice(0, 20) } : null; }
-  if (o.k === 'd') return LV[o.l] && SUM.test(o.c) ? { ...b, l: o.l, c: o.c, res: ranked(o.res), ...(o.q === 1 ? { q: 1 } : {}) } : null;
+  if (o.k === 'd') return LV[o.l] && SUM.test(o.c) ? { ...b, l: o.l, c: o.c, res: ranked(o.res), ...Object.fromEntries(['q', 'v', 'n'].filter(f => o[f] === 1).map(f => [f, 1])) } : null;
   if (o.k === 'x') return { ...b, ...spent };
   if (o.k === 'c') { const c = { ...b, ...DEF, pt: [] }; if (int(o.tips, 0, 10)) c.tips = o.tips; for (const k in OPTS) if (OPTS[k][2].some(v => v[0] === o[k])) c[k] = o[k]; return c; }
   if (o.day != null && !okDay(o.day)) return null; const day = { ...(o.day != null ? { day: o.day } : {}), ...(int(o.no, 1, 9999) ? { no: o.no } : {}), ...(o.re === 1 ? { re: 1 } : {}), ...(ID8.test(o.du) ? { du: o.du } : {}), ...(o.k === 'g' && int(o.at, T0, T1) ? { at: o.at } : {}) };
@@ -707,7 +708,7 @@ function home() {
   const all = Object.entries(items), run = all.filter(([, o]) => o.k === 'g' && !strict(o)).sort((a, b) => b[1].upd - a[1].upd), log = all.map(e => e[1]).filter(o => o.k === 'r' && !o.re);
   const card = ([k, g], big) => { const free = g.giv.filter(v => !v).length, full = g.val.filter(Boolean).length - g.giv.length + free, pc = Math.round(full / free * 100);
     return `<div class="game"><button class="open" data-k="${k}" aria-label="${tx`Reprendre : ${LV[g.level].n}, ${pc} % remplie`}"><span class="pic"><svg class="mini" viewBox="-6 -6 ${g.C * 100 + 12} ${g.R * 100 + 12}">${plates(g, (i, x, y) => (g.giv[i] ? `<circle class="dot" cx="${x + 50}" cy="${y + 50}" r="33"/>` : '') + (g.val[i] ? `<g class="${g.giv[i] ? '' : 'mine'}"><text class="num" x="${x + 50}" y="${y + 66}">${g.val[i]}</text></g>` : ''))}</svg></span><span class="info"><b>${LV[g.level].n}${g.no ? ` <small>${tx`n° ${g.no}`}</small>` : ''}</b>${big ? `<span>${tx`${pc} % remplie en ${fmt(g.sec)}`}</span>` : ''}<span class="bar"><i style="width:${pc}%"></i></span>${big ? `<span class="go">${tx`Reprendre`}</span>` : ''}</span></button><button class="ic x" data-x="${k}" aria-label="${tx`Supprimer cette partie`}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>`; };
-  offerIcon(); door(); versus(); shelves(); const L = ledger(), due = L.due.length;
+  offerIcon(); door(); versus(); tally(); shelves(); const L = ledger(), due = L.due.length;
   $('prog').innerHTML = `<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23" stroke="var(--deep)"/>${L.pct ? `<circle cx="26" cy="26" r="23" stroke="var(--on)" pathLength="100" stroke-dasharray="${L.pct} 100"/>` : ''}</svg>${face(L)}${face.own ? `<span class="nv">${L.L}</span>` : ''}${due ? `<span class="due">${due}</span>` : ''}`;
   $('prog').setAttribute('aria-label', [tx`Mon profil`, alias(), tx`Niveau ${L.L}`, title(L.L), tx`${L.into} / ${L.need} points`, `${L.done}/${FEATS.length} ${tx`défis`}`, due > 1 ? tx`${due} gains à collecter` : due ? tx`1 gain à collecter` : ''].filter(Boolean).join(', '));
   $('hero').innerHTML = run.length ? card(run[0], true) : `<p id="none">${tx`Aucune partie en cours. Choisis un niveau pour commencer.`}</p>`;
@@ -900,7 +901,7 @@ function check() { // grille remplie mais fausse
 }
 function win() {
   if (G.du) race(); const old = best(G.level), was = ledger(), shut = Object.keys(GATES).filter(l => !isOpen(l)); G.done = true; G.hist = []; sel = -1; calm(); draw(); $('board').classList.add('win'); vibre('succes');
-  const now = Date.now(), o = items[id] = { k: 'r', upd: stamp(G.upd), l: G.level, s: G.sec, t: now, h: G.tips, e: faults(), p: G.opt.pen, pt: G.pt, jt: G.jt, ...(G.day ? { day: G.day, ...(G.day === utc() ? {} : { rk: 0 }) } : {}), ...(G.no ? { no: G.no } : {}), ...(G.re ? { re: 1 } : {}), ...(G.du ? { du: G.du } : {}) }; if (G.du) seal(G.du, o); store(); push(); if (G.day) { sync(); bell(); }
+  const now = Date.now(), o = items[id] = { k: 'r', upd: stamp(G.upd), l: G.level, s: G.sec, t: now, h: G.tips, e: faults(), p: G.opt.pen, pt: G.pt, jt: G.jt, ...(G.day ? { day: G.day, ...(G.day === utc() ? {} : { rk: 0 }) } : {}), ...(G.no ? { no: G.no } : {}), ...(G.re ? { re: 1 } : {}), ...(G.du ? { du: G.du } : {}) }; if (G.du) seal(G.du, o); store(); push(); if (G.du) tally(true); if (G.day) { sync(); bell(); }
   const L = ledger(id), f = faults(), rec = pace(o), n = L.due.length, up = L.L > was.L;
   $('endt').textContent = tx`Niveau ${/en|de/.test(LG) ? LV[G.level].n : LV[G.level].n.toLowerCase()} en ${fmt(G.sec)}` + (f ? tx`, avec ${plural(f, 'erreur')}` + (G.opt.pen ? ` (+${fmt(f * G.opt.pen)})` : '') : tx`, sans erreur`) + (G.tips ? tx` et ${plural(G.tips, 'indice')}.` : !old ? tx` et sans indice.` : rec < old ? tx`. Ton ancien record était de ${fmt(old)}.` : tx`. Ton record est de ${fmt(old)}.`);
   $('gain').innerHTML = `<p><b>+${plural(L.pts, 'point')}</b><span>${tx`Niveau ${L.L}`}</span></p><span class="bar"><i style="width:${L.pct}%;--from:${up ? 0 : was.pct}%"></i></span>`;
@@ -989,7 +990,7 @@ const hash = t => { let h = 2166136261; for (const c of t) h = Math.imul(h ^ c.c
 const url64 = t => pack(t).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), un64 = t => unpack(t.replace(/-/g, '+').replace(/_/g, '/'));
 let called = '', lostLink = false, pend = null, lev = 'moyen'; // called = défi reçu à montrer ; pend = défi dont on lit les règles
 const whoami = () => { if (!items.pid) items.pid = { k: 'i', upd: stamp(), ids: [rand(6)] }; return items.pid.ids[0]; };
-function duel(did) { const D = items['u' + did]; if (D?.k !== 'd') return null; const w = items['w' + did], mine = items.pid?.ids || [], me = D.res.find(a => mine.includes(a[0])), him = D.res.filter(a => a !== me && !mine.includes(a[0])); return { did, l: D.l, c: D.c, me, him, best: him[0], run: !me && w?.k === 'g' ? w : null, quit: !me && !!D.q, t: D.upd }; }
+function duel(did) { const D = items['u' + did]; if (D?.k !== 'd') return null; const w = items['w' + did], mine = items.pid?.ids || [], me = D.res.find(a => mine.includes(a[0])), him = D.res.filter(a => a !== me && !mine.includes(a[0])); return { did, l: D.l, c: D.c, me, him, best: him[0], run: !me && w?.k === 'g' ? w : null, quit: !me && !!D.q, sent: !!D.v, fresh: !!(me && D.n), t: D.upd }; }
 const duels = () => Object.keys(items).filter(k => k[0] === 'u' && ID8.test(k.slice(1))).map(k => duel(k.slice(1))).filter(Boolean).sort((a, b) => b.t - a.t);
 const gap = d => d.best[2] - d.me[2], verb = d => !d.best ? tx`Ton défi est prêt !` : gap(d) > 0 ? tx`Gagné !` : gap(d) < 0 ? tx`Perdu !` : tx`Égalité !`;
 function duelGrid(did, l) { let p = null; for (let i = 0; !p && i < 50; i++) p = Tectonic.generate(l, hash(did) + i | 0); if (p) p.col = paint(Tectonic.geometry(p.C, p.R, p.reg).zones, p.reg, p.C, p.R); return p; }
@@ -1000,34 +1001,53 @@ function receive(t) { // lit un lien de défi ; rend son numéro, ou '' s'il est
   const m = /duel=([\w-]{8,3000})z(?![\w-])/.exec(t); let a = null; try { a = JSON.parse(un64(m[1])); } catch {} if (!Array.isArray(a)) return '';
   const [i, did, c, res] = a, l = LVS[i], R = ranked(res), k = 'u' + did, D = items[k]; if (!l || !ID8.test(did) || !SUM.test(c) || !R.length) return '';
   if (D?.k === 'd' && D.c !== c) return did; const w = items['w' + did], q = D?.q || w?.k === 'x'; // grille déjà vue : pas de second essai, même si le duel a quitté la liste
-  items[k] = { k: 'd', upd: stamp(D?.upd), l, c, res: ranked([...(D?.k === 'd' ? D.res : []), ...R]), ...(q ? { q: 1 } : {}) }; if (w?.k === 'r' && !duel(did).me) seal(did, w); store(); push(); return did;
+  items[k] = { k: 'd', upd: stamp(D?.upd), l, c, res: ranked([...(D?.k === 'd' ? D.res : []), ...R]), ...(q ? { q: 1 } : {}), ...(D?.v ? { v: 1 } : {}) }; if (w?.k === 'r' && !duel(did).me) seal(did, w); store(); push(); return did;
 }
 const link = d => { const R = ranked([...d.him, d.me]), keep = R.slice(0, 8); if (!keep.includes(R.find(a => a[0] === d.me[0]))) keep[7] = d.me; return MAISON + '#duel=' + url64(JSON.stringify([LVS.indexOf(d.l), d.did, d.c, keep])) + 'z'; };
 function invite(did) { // le joueur choisit lui-même à qui il envoie
   const d = duel(did), n = LV[d.l].n, t = (!d.best ? tx`${d.me[1]} te défie sur Suguru Quest ! Niveau ${n}, ${fmt(d.me[2])} à battre. Même grille, un seul essai :` : [tx`Duel Suguru Quest, niveau ${n} :`, ...ranked([...d.him, d.me]).map((a, i) => `${i + 1}. ${a[1]}, ${fmt(a[2])}`), tx`Ouvre le lien pour voir le résultat ou jouer la même grille :`].join('\n')) + '\n' + link(d);
-  const sent = x => { const e = $('dun'); if (e) { e.hidden = false; e.textContent = x; } }, after = d.best ? '' : ' ' + tx`Quand ton ami aura joué, il te renverra un lien avec son temps.`;
+  const sent = x => { const e = $('dun'); if (e) { e.hidden = false; e.textContent = x; } }, after = d.best ? '' : ' ' + (NUAGE ? tx`Quand ton ami aura joué, son résultat s’affichera ici tout seul.` : tx`Quand ton ami aura joué, il te renverra un lien avec son temps.`);
   if (APP) { natif('partage', t); return sent(tx`Choisis à qui l’envoyer.` + after); }
   const copy = () => navigator.clipboard ? navigator.clipboard.writeText(t).then(() => sent(tx`Message copié : colle-le dans une conversation.` + after), () => sent(tx`Copie impossible ici`)) : sent(tx`Copie impossible ici`);
   navigator.share ? navigator.share({ text: t }).then(() => sent(tx`C’est envoyé !` + after), e => { if (e?.name !== 'AbortError') copy(); }) : copy();
 }
-function versus() { // carte de l'accueil
-  const b = $('versus'); b.hidden = OLD; if (OLD) return; const L = duels(), run = L.find(d => d.run), todo = L.find(d => !d.me && !d.run && !d.quit && d.best), x = run || todo; b.dataset.d = x ? x.did : '';
-  b.innerHTML = `<span class="cal">VS</span><span><b>${run ? tx`Duel en cours` : todo ? tx`${esc(todo.best[1])} te défie` : tx`Duel`}</b>${run ? tx`Le chrono tourne !` : todo ? tx`${LV[todo.l].n}, ${fmt(todo.best[2])} à battre` : tx`Défie un ami sur la même grille`}</span><span class="go">${run ? tx`Reprendre` : todo ? tx`Jouer` : tx`Défier`}</span>`;
+// Résultats en ligne : mes duels finis partent, ceux de mes adversaires arrivent. Sans réseau ou sans service, le lien suffit toujours.
+const NUAGE = (APP || SITE) && window.NUAGE || null; let tallied = 0, tallying = false, seen1 = '';
+async function tally(now) {
+  if (!NUAGE || tallying || navigator.onLine === false || Date.now() - tallied < (now ? 1500 : 15e3)) return; const L = duels().filter(d => Date.now() - d.t < 80 * 864e5).slice(0, 40); if (!L.length) return;
+  tallying = true; tallied = Date.now(); const stop = new AbortController(), t = setTimeout(() => stop.abort(), 10e3); let got = null;
+  try {
+    const envoi = L.filter(d => d.me && !d.sent).map(d => ({ d: d.did, c: d.c, l: LVS.indexOf(d.l), j: d.me[0], n: d.me[1], s: d.me[2], e: d.me[3], h: d.me[4], t: d.me[5] }));
+    const r = await fetch(NUAGE.u + '/rest/v1/rpc/duels_sync', { method: 'POST', headers: { apikey: NUAGE.k, 'Content-Type': 'application/json' }, body: JSON.stringify({ envoi, ids: L.map(d => d.did) }), signal: stop.signal }); if (r.ok) got = await r.json();
+  } catch {} finally { clearTimeout(t); tallying = false; }
+  if (!got || typeof got !== 'object') return; let any = false; const news = [], mine = items.pid?.ids || [];
+  for (const { did } of L) {
+    const o = got[did], D = items['u' + did]; if (!o || D?.k !== 'd' || o.c !== D.c) continue; const had = new Set(D.res.map(a => a[0])), R = ranked(o.r), add = R.filter(a => !had.has(a[0])), v = R.some(a => mine.includes(a[0])); if (!add.length && !(v && !D.v)) continue;
+    any = true; const fresh = add.some(a => !mine.includes(a[0])) && duel(did).me; items['u' + did] = { ...D, res: ranked([...D.res, ...add]), ...(v ? { v: 1 } : {}), ...(fresh ? { n: 1 } : {}), upd: stamp(D.upd) }; if (fresh) news.push(did);
+  }
+  if (!any) return; store(); push(); if (G) return; if (!$('home').hidden) versus();
+  if ($('duo').open) { if (seen1 === 'arena') { if (!$('dul')?.value) arena(); } else if (seen1 && got[seen1]) verdict(seen1); }
+  else if (news.length && !document.querySelector('dialog[open]')) { vibre('gain'); warn(news.length > 1 ? tx`${news.length} duels ont un nouveau résultat.` : tx`${duel(news[0]).best[1]} a joué ton duel !`, tx`Voir`, () => news.length > 1 ? arena() : verdict(news[0])); }
 }
-function stage(title, html) { $('duh').textContent = title.replace(/ ([?!:])/g, '\u00a0$1'); $('dub').innerHTML = html.replace(/ ([?!:])(?=\s|<)/g, '\u00a0$1'); if (!$('duo').open) $('duo').showModal(); $('duo').scrollTop = 0; $('duh').focus(); }
+setInterval(() => { if (!document.hidden && !G && ($('duo').open || !$('home').hidden)) { if ($('duo').open && seen1 || Date.now() - tallied > 6e4) tally(); } }, 5000);
+function versus() { // carte de l'accueil
+  const b = $('versus'); b.hidden = OLD; if (OLD) return; const L = duels(), run = L.find(d => d.run), fresh = !run && L.find(d => d.fresh), todo = L.find(d => !d.me && !d.run && !d.quit && d.best), x = run || fresh || todo; b.dataset.d = x ? x.did : '';
+  b.innerHTML = `<span class="cal">VS</span><span><b>${run ? tx`Duel en cours` : fresh ? tx`Ton duel a un résultat` : todo ? tx`${esc(todo.best[1])} te défie` : tx`Duel`}</b>${run ? tx`Le chrono tourne !` : fresh ? tx`${LV[fresh.l].n} contre ${esc(fresh.best[1])}` : todo ? tx`${LV[todo.l].n}, ${fmt(todo.best[2])} à battre` : tx`Défie un ami sur la même grille`}</span><span class="go">${run ? tx`Reprendre` : fresh ? tx`Voir` : todo ? tx`Jouer` : tx`Défier`}</span>`;
+}
+function stage(title, html, key = '') { seen1 = key; $('duh').textContent = title.replace(/ ([?!:])/g, '\u00a0$1'); $('dub').innerHTML = html.replace(/ ([?!:])(?=\s|<)/g, '\u00a0$1'); if (!$('duo').open) $('duo').showModal(); $('duo').scrollTop = 0; $('duh').focus(); }
 function arena() { // créer un défi, retrouver les autres
   if (!isOpen(lev)) lev = 'moyen'; const L = duels().slice(0, 30), T = { wait: '', todo: 1, win: 3, lose: 0, tie: 4 }, state = d => d.run ? ['todo', tx`En cours`] : d.quit ? ['wait', tx`Abandonné`] : !d.me ? ['todo', tx`À jouer`] : !d.best ? ['wait', tx`En attente`] : gap(d) > 0 ? ['win', tx`Gagné`] : gap(d) < 0 ? ['lose', tx`Perdu`] : ['tie', tx`Égalité`];
   stage(tx`Duel`, `<p>${tx`Joue une grille, puis envoie-la à un ami ou à un groupe. Le meilleur temps gagne.`}</p><div class="seg" role="group" aria-label="${tx`Niveau du duel`}">${LVS.filter(isOpen).map(l => `<button data-lv="${l}" aria-pressed="${l === lev}">${LV[l].n}</button>`).join('')}</div><button class="go big" data-a="new">${tx`Créer un défi`}</button>`
     + (APP || POSED ? `<label class="lab" for="dul">${tx`On t’a envoyé un défi ?`}</label><input id="dul" class="area" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${tx`Colle le lien ici`}"><p class="note" id="dun" role="status" hidden></p>` : '')
     + (L.length ? `<h3>${tx`Mes duels`}</h3><ul class="runs">${L.map(d => { const [k, t] = state(d), c = T[k]; return `<li><button data-d="${d.did}"><b>${d.best ? d.him.slice(0, 3).map(a => esc(a[1])).join(', ') + (d.him.length > 3 ? ` +${d.him.length - 3}` : '') : tx`Mon défi`}</b><small>${!d.me && d.best ? tx`${LV[d.l].n}, ${fmt(d.best[2])} à battre` : LV[d.l].n + (d.me ? ', ' + fmt(d.me[2]) : '') + (d.best ? tx` contre ${fmt(d.best[2])}` : '')}</small><i${c === '' ? '' : ` style="${tone(c)}"`}>${t}</i></button></li>`; }).join('')}</ul>` : '')
-    + `<div class="act"><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
+    + `<div class="act"><button class="no" data-a="shut">${tx`Fermer`}</button></div>`, 'arena'); tally();
 }
 function terms(did, l) { // les règles, avant que le chrono parte
   const d = did ? duel(did) : null, who = d?.best; if (did && !d) return arena(); pend = { did, l: d ? d.l : l }; const n = LV[pend.l].n;
   if (d?.run) return stage(tx`Duel en cours`, `<p>${who ? tx`${n}, ${fmt(who[2])} à battre.` : tx`Niveau ${n}.`} ${tx`Le chrono tourne !`}</p><p class="note" id="dun" role="status" hidden></p><button class="go big" data-a="go">${tx`Reprendre`}</button><div class="act"><button class="no" data-a="quit" data-d="${did}">${tx`Abandonner`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
   stage(who ? tx`${who[1]} te défie !` : tx`Nouveau défi`, `<p>${who ? `${tx`${n}, ${fmt(who[2])} à battre.`}${d.him.length > 1 ? ' ' + tx`${d.him.length} joueurs ont déjà fini.` : ''}${isOpen(d.l) ? '' : ' ' + tx`Ce niveau est corsé : tu ne l’as pas encore débloqué.`}` : tx`Niveau ${n}. Tu joues d’abord, puis tu envoies la même grille.`}</p><ul class="laws">${[...$('dayr').querySelectorAll('li')].slice(0, 3).map(e => e.outerHTML).join('')}<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2.500 4L17 13H6"/></svg><span><b>${tx`Un seul essai`}</b>${tx`Le chrono continue même si tu quittes la grille.`}</span></li></ul>`
-    + (alias() ? '' : `<label class="lab" for="dup">${tx`Ton pseudo`}</label><span class="sub">${tx`Tes adversaires le verront.`}</span><input id="dup" class="area" maxlength="16" autocomplete="off" autocapitalize="words" spellcheck="false">`)
-    + `<p class="note" id="dun" role="status" hidden></p><button class="go big" data-a="go">${tx`Commencer`}</button><div class="act">${did ? `<button class="no" data-a="quit" data-d="${did}">${tx`Refuser`}</button><button class="no" data-a="back">${tx`Mes duels`}</button>` : ''}<button class="no" data-a="${did ? 'shut' : 'back'}">${tx`Plus tard`}</button>${did && SITE && IOS && !POSED ? `<button class="no" data-a="carry">${tx`Jouer dans l’icône`}</button>` : ''}</div>`);
+    + (alias() ? '' : `<label class="lab" for="dup">${tx`Ton pseudo`}</label><span class="sub">${NUAGE ? tx`Les joueurs du duel le verront avec ton temps. Ces résultats sont gardés en ligne 90 jours.` : tx`Tes adversaires le verront.`}</span><input id="dup" class="area" maxlength="16" autocomplete="off" autocapitalize="words" spellcheck="false">`)
+    + `<p class="note" id="dun" role="status" hidden></p><button class="go big" data-a="go">${tx`Commencer`}</button><div class="act">${did ? `<button class="no" data-a="quit" data-d="${did}">${tx`Refuser`}</button><button class="no" data-a="back">${tx`Mes duels`}</button>` : ''}<button class="no" data-a="${did ? 'shut' : 'back'}">${tx`Plus tard`}</button>${did && SITE && IOS && !POSED ? `<button class="no" data-a="carry">${tx`Jouer dans l’icône`}</button>` : ''}</div>${who ? `<p class="sub" style="margin-top:14px;text-align:center">${tx`Tu as déjà joué ce défi sur un autre appareil ou dans l’app ?`}</p><div class="act" style="margin-top:2px;justify-content:center">${d.him.slice(0, 6).map(a => `<button class="no" data-a="me" data-d="${did}" data-p="${a[0]}">${tx`Je suis ${esc(a[1])}`}</button>`).join('')}</div>` : ''}`);
 }
 function fight() {
   const tell = t => { $('dun').hidden = false; $('dun').textContent = t; }, n = alias() || nickname($('dup')?.value); if (!n) { tell(tx`Écris d’abord ton pseudo.`); return $('dup').focus(); }
@@ -1043,17 +1063,22 @@ function count(n) { // 3, 2, 1 : la grille reste cachée jusqu'au départ
 }
 const board = (d, l) => `<ol class="tab">${l.map((a, i) => `<li${a[0] === d.me?.[0] ? ` class="me" style="${tone(LV[d.l].c)}"` : ''}><i>${i + 1}</i><span><b>${esc(a[1])}${a[0] === d.me?.[0] ? ` (${tx`toi`})` : ''}</b>${[a[3] && plural(a[3], 'erreur'), a[4] && plural(a[4], 'indice')].filter(Boolean).join(', ') || tx`sans faute`}</span><strong>${fmt(a[2])}</strong></li>`).join('')}</ol>`;
 function verdict(did) { // résultat, ou règles si je n'ai pas encore joué
+  if (items['u' + did]?.n) { const { n, ...D } = items['u' + did]; items['u' + did] = { ...D, upd: stamp(D.upd) }; store(); if (!G) versus(); }
   const d = duel(did); if (!d) return arena(); if (d.quit) return stage(tx`Duel abandonné`, `<p>${tx`Il n’y a qu’un seul essai par grille. Propose une revanche !`}</p>${board(d, d.him)}<button class="go big" data-a="more" data-lv="${d.l}">${tx`Revanche`}</button><div class="act"><button class="no" data-a="quit" data-d="${did}">${tx`Retirer`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
   if (!d.me) return terms(did);
-  const all = ranked([...d.him, d.me]), at = all.findIndex(a => a[0] === d.me[0]) + 1, g = d.best && gap(d), last = d.best && all.every(a => a[5] <= d.me[5]), one = d.him.length === 1 && d.best[0], [won, lost] = one ? duels().reduce((s, x) => { const h = x.me && x.him.find(a => a[0] === one); if (h) { if (h[2] > x.me[2]) s[0]++; else if (h[2] < x.me[2]) s[1]++; } return s; }, [0, 0]) : [0, 0];
-  const info = !d.best ? tx`Envoie-le à un ami ou à un groupe : chacun aura la même grille et un seul essai.` : (g > 0 ? tx`Tu bats ${esc(d.best[1])} de ${span(g)}.` : g < 0 ? tx`${esc(d.best[1])} te bat de ${span(-g)}.` : tx`Même temps que ${esc(d.best[1])} : il faut une revanche.`) + (all.length > 2 ? ' ' + tx`Tu es ${nth(at)} sur ${all.length}.` : '') + (won + lost > 1 ? ' ' + tx`Entre vous : ${won} à ${lost}.` : '');
+  const all = ranked([...d.him, d.me]), at = all.findIndex(a => a[0] === d.me[0]) + 1, g = d.best && gap(d), last = d.best && !d.sent && all.every(a => a[5] <= d.me[5]), one = d.him.length === 1 && d.best[0], [won, lost] = one ? duels().reduce((s, x) => { const h = x.me && x.him.find(a => a[0] === one); if (h) { if (h[2] > x.me[2]) s[0]++; else if (h[2] < x.me[2]) s[1]++; } return s; }, [0, 0]) : [0, 0];
+  const info = !d.best ? tx`Envoie-le à un ami ou à un groupe : chacun aura la même grille et un seul essai.` : (g > 0 ? tx`Tu bats ${esc(d.best[1])} de ${span(g)}.` : g < 0 ? tx`${esc(d.best[1])} te bat de ${span(-g)}.` : tx`Même temps que ${esc(d.best[1])} : il faut une revanche.`) + (all.length > 2 ? ' ' + tx`Tu es ${nth(at)} sur ${all.length}.` : '') + (won + lost > 1 ? ' ' + tx`Entre vous : ${won} à ${lost}.` : '') + (d.sent && all.every(a => a[5] <= d.me[5]) ? ' ' + tx`Ton résultat est envoyé : tes adversaires le verront dans leur jeu.` : '');
   const send = big => `<button class="${big ? 'go big' : 'no'}" data-a="send" data-d="${did}">${!d.best ? tx`Envoyer le défi` : last ? tx`Envoyer mon résultat` : tx`Inviter un autre ami`}</button>`, more = big => `<button class="${big ? 'go big' : 'no'}" data-a="more" data-lv="${d.l}">${tx`Revanche`}</button>`;
-  stage(verb(d), `<p>${info}</p>${board(d, all)}<p class="note" id="dun" role="status" hidden></p>${!d.best || last ? send(1) : more(1)}<div class="act">${!d.best ? '' : last ? more() : send()}<button class="no" data-a="quit" data-d="${did}">${tx`Retirer`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
+  stage(verb(d), `<p>${info}</p>${board(d, all)}<p class="note" id="dun" role="status" hidden></p>${!d.best || last ? send(1) : more(1)}<div class="act">${!d.best ? '' : last ? more() : send()}<button class="no" data-a="quit" data-d="${did}">${tx`Retirer`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`, did); tally();
 }
 // Quitter un duel : effacé s'il n'a été envoyé à personne, abandonné si la grille a été vue, refusé sinon. On confirme toujours.
 function leave(did) {
   const d = duel(did); if (!d) return arena(); const [t, p, ok] = d.run ? [tx`Abandonner ce duel ?`, d.best ? tx`Tu n’as qu’un seul essai : tu ne pourras plus jouer cette grille.` : tx`Personne ne l’a encore reçu : il sera simplement effacé.`, tx`Abandonner`] : !d.me && !d.quit ? [tx`Refuser ce défi ?`, tx`Il disparaîtra de ta liste. Tu pourras encore changer d’avis avec le lien de ton ami.`, tx`Refuser`] : [tx`Retirer ce duel ?`, d.best && d.me ? tx`Il disparaîtra de ta liste et ne comptera plus dans le score entre vous.` : tx`Il disparaîtra de ta liste.`, tx`Retirer`];
   stage(t, `<p>${p}</p><button class="go big" data-a="sure" data-d="${did}">${ok}</button><div class="act"><button class="no" data-a="keep" data-d="${did}">${tx`Annuler`}</button></div>`);
+}
+function itsMe(did, p, ok) {
+  const a = duel(did)?.him.find(x => x[0] === p); if (!a) return arena(); if (!ok) return stage(tx`Tu es ${a[1]} ?`, `<p>${tx`Ton résultat est déjà enregistré : tu le verras ici, mais tu ne pourras plus jouer cette grille.`}</p><button class="go big" data-a="yes" data-d="${did}" data-p="${p}">${tx`Oui, c’est moi`}</button><div class="act"><button class="no" data-a="keep" data-d="${did}">${tx`Annuler`}</button></div>`);
+  items.pid = { k: 'i', upd: stamp(items.pid?.upd), ids: [...new Set([p, ...(items.pid?.ids || [])])] }; if (!alias()) items.me = { ...items.me, k: 'm', n: a[1], upd: stamp(items.me?.upd) }; store(); push(); if (!G) home(); verdict(did);
 }
 function sure(did) {
   const d = duel(did), D = items['u' + did], w = items['w' + did]; if (!d) return arena(); const gone = o => ({ k: 'x', upd: stamp(o?.upd), pt: [], jt: [] });
@@ -1065,7 +1090,7 @@ function answer() { const d = called, bad = lostLink; called = ''; lostLink = fa
 $('versus').onclick = () => { const d = $('versus').dataset.d; d ? verdict(d) : arena(); };
 $('dub').onclick = e => {
   const b = e.target.closest('button'); if (!b) return; const { a, d, lv } = b.dataset;
-  if (a === 'shut') { $('duo').close(); if (!G) home(); } else if (a === 'back') arena(); else if (a === 'new') terms('', lev); else if (a === 'go') fight(); else if (a === 'send') invite(d); else if (a === 'quit') leave(d); else if (a === 'sure') sure(d); else if (a === 'keep') verdict(d); else if (a === 'more') terms('', lv);
+  if (a === 'shut') { $('duo').close(); if (!G) home(); } else if (a === 'back') arena(); else if (a === 'new') terms('', lev); else if (a === 'go') fight(); else if (a === 'send') invite(d); else if (a === 'quit') leave(d); else if (a === 'sure') sure(d); else if (a === 'keep') verdict(d); else if (a === 'me' || a === 'yes') itsMe(d, b.dataset.p, a === 'yes'); else if (a === 'more') terms('', lv);
   else if (a === 'carry') { const t = duel(pend.did), done = x => { $('dun').hidden = false; $('dun').textContent = x; }; navigator.clipboard ? navigator.clipboard.writeText(link({ ...t, me: t.best, him: t.him.slice(1) })).then(() => done(tx`Lien copié. Ouvre le jeu depuis son icône, touche « Duel » et colle-le.`), () => done(tx`Copie impossible ici`)) : done(tx`Copie impossible ici`); }
   else if (d) verdict(d); else if (lv) { lev = lv; $('dub').querySelectorAll('[data-lv]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
 };
@@ -1228,7 +1253,7 @@ let shown = utc(), beat = 0, ticked = performance.now(), part = 0;
 setInterval(() => { const at = performance.now(), dt = Math.min(3000, at - ticked); ticked = at; if (G?.du && !G.done) { const was = G.sec; race(); $('time').textContent = fmt(G.sec); if ((was / 5 | 0) !== (G.sec / 5 | 0)) save(); return; }
    if (!G && !$('home').hidden && ++beat % 20 === 0) { if (shown !== utc()) { shown = utc(); home(); sync(); } else dailyCard(); }
   if (G && !G.done && !document.hidden && (G.day || !document.querySelector('dialog[open]')) && (part += dt) >= 950) { const n = Math.round(part / 1000); part -= n * 1000; const was = G.sec; G.sec += n; $('time').textContent = fmt(G.sec); if ((was / 5 | 0) !== (G.sec / 5 | 0)) save(); if ((was / 30 | 0) !== (G.sec / 30 | 0)) push(); if ($('msg').hidden && !document.querySelector('dialog[open]') && ++idle === (cfg.idle && guided(G) ? 20 : cfg.idle) && (left() || spare())) nudge(); } }, 1000);
-document.addEventListener('visibilitychange', () => { if (document.hidden) { if (G) save(); push(); } else { pull(); bell(); } });
+document.addEventListener('visibilitychange', () => { if (document.hidden) { if (G) save(); push(); } else { pull(); bell(); tally(true); } });
 
 const demo = (id, C, R, reg, dig, bad = []) => { $(id).setAttribute('viewBox', `-6 -6 ${C * 100 + 12} ${R * 100 + 12}`); $(id).innerHTML = plates({ C, R, reg }, (i, x, y) => dig[i] ? `<g${bad.includes(i) ? ' class="bad"' : ''}><text class="num" x="${x + 50}" y="${y + 66}">${dig[i]}</text></g>` : ''); };
 demo('r1', 3, 2, [0, 0, 1, 0, 0, 1], [1, 3, 0, 4, 2, 0]);
@@ -1290,6 +1315,9 @@ $('tuto').addEventListener('close', () => { clearTimeout(tuT); if (!items.tuto) 
 const gate = {};
 // Notes de mise à jour, la plus récente en tête : [couleur, dessin, titre, texte]. La pop-up montre une fois celles que le joueur n'a pas encore vues ; les réglages gardent tout.
 const NOTES = [
+  { n: 5, d: '2026-12-26', net: true, l: [
+    [0, 'M20 5v5h-5M4 19v-5h5M18.500 10a7 7 0 0 0-12.500-2.500M5.500 14A7 7 0 0 0 18 16.500', 'Les duels se mettent à jour tout seuls', 'Quand ton ami finit la grille, son temps s’affiche dans ton jeu. Les résultats des duels sont gardés en ligne 90 jours.'],
+    [2, 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.8-4 3.800-6 7.500-6s6.700 2 7.500 6', 'Ton propre défi te reconnaît', 'Si tu ouvres ton lien dans un autre navigateur, touche « Je suis… » pour voir le résultat.']] },
   { n: 4, d: '2026-12-26', l: [
     [1, 'M6.500 11h11a1.500 1.500 0 0 1 1.500 1.500v6a1.500 1.500 0 0 1-1.500 1.500h-11A1.500 1.500 0 0 1 5 18.500v-6A1.500 1.500 0 0 1 6.500 11zM8 11V8a4 4 0 0 1 8 0v3', 'Des niveaux qui s’ouvrent en jouant', '5 grilles Moyen ouvrent Difficile, puis 5 grilles Difficile ouvrent Extrême. Un niveau déjà joué reste ouvert.'],
     ...(RAPPELS ? [[4, 'M6 16.500V11a6 6 0 0 1 12 0v5.500l1.500 1.500h-15zM10 20.500h4', 'Un rappel pour la grille du jour', 'Choisis l’heure dans les réglages. Rien ne s’affiche si tu as déjà joué.']] : []),
@@ -1315,7 +1343,7 @@ const NOTES = [
   { n: 0, d: '2026-12-23', l: [
     [0, 'M4.500 6h15v14h-15zM4.500 10.500h15M8.500 3.500v4M15.500 3.500v4', 'La grille du jour', 'Chaque jour, la même grille pour tout le monde.'],
     [4, 'M6 21V4M6 5h11l-2.500 4L17 13H6', 'Première version du jeu', 'Trois niveaux, des défis à réussir et une cagnotte d’indices.']] }
-].filter(e => !e.web || !APP);
+].filter(e => (!e.web || !APP) && (!e.net || NUAGE));
 const lastNote = () => Math.max(0, ...Object.keys(items).map(k => +(/^news(\d+)$/.exec(k)?.[1] || 0)));
 const told = () => { const k = 'news' + NOTES[0].n; if (items[k]) return; items[k] = { k: 't', upd: stamp() }; store(); push(); };
 function news(all) {
@@ -1379,7 +1407,7 @@ function start(d) {
   tune(); home(); if (d?.cur && items[d.cur]?.k === 'g') play1(d.cur, items[d.cur]);
   try { opening(!!d?.items); } catch { document.documentElement.classList.remove('intro'); $('intro')?.remove(); greet('anim'); }
   (async () => { try { const [db, user] = await Promise.all([window.claude?.use?.('db'), window.claude?.use?.('user')]); const u = db && user && await user.id();
-    if (u && await user.can?.('data.write') !== false) { base = db; uid = u; col = db.collection('data/users/' + u); await pull(true); } else alone(); } catch { alone(); } greet('cloud'); })(); setTimeout(() => greet('cloud'), 4000); bell(); if (RAPPELS) natif('pret');
+    if (u && await user.can?.('data.write') !== false) { base = db; uid = u; col = db.collection('data/users/' + u); await pull(true); } else alone(); } catch { alone(); } greet('cloud'); })(); setTimeout(() => greet('cloud'), 4000); bell(); tally(true); if (RAPPELS) natif('pret');
   };
   SITE && location.hash ? arrive().then(go) : go(); // les parties apportées par le lien d'abord
 }
