@@ -210,4 +210,9 @@ const PACKS = {
     'aabbbcddaaabccddeffbccgdefffhhgiejhhhggijjjkllgimnjkkllimmmokplimqooopprqqqopprr bab1dae43edcb3baabaededccedcac1bbabedbe44ecacacaca2dbede2deacabcacbdedeabdacbcbc'
   ]
 };
-if (typeof module !== 'undefined') module.exports = PACKS;
+// Coup de pouce : cases données en plus, un signe par case (0-9, a-z, A-Z, -), dans l'ordre des grilles. Large au début du niveau, un seul chiffre ensuite.
+const PLUS = {
+  moyen: '7ceqrsDH vADE fsDE drBF 379dpBDI fC 0z dqwF c C t k l y H d v H w E 3 I I u v J H l r C x y K d w j 6 c 3 e F r c f J 5 L b D 3'.split(' '),
+  difficile: '578anuJMNX 14bf 18rtzD- lBLO 1jwP goyY nS c t qN- G Q Q j 2 B w o n J b f o 7 c p J o a q r z I Z Y B u d g n - d f w K r h 2 M S'.split(' ')
+};
+if (typeof module !== 'undefined') { module.exports = PACKS; Object.defineProperty(PACKS, "PLUS", { value: PLUS }); }
