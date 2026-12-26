@@ -5,7 +5,7 @@
 <meta name="description" content="Le jeu de chiffres Suguru en couleurs : quatre niveaux, une grille du jour et des indices qui expliquent. Gratuit, sans pub, sans compte.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#7fd9d0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#06343c" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest?v=261226l"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226l"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226l">
+<link rel="manifest" href="manifest.webmanifest?v=261226m"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226m"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226m">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suguru Quest"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website"><meta property="og:title" content="Suguru Quest"><meta property="og:description" content="Le jeu de chiffres en couleurs. Gratuit, sans pub, sans compte."><meta property="og:url" content="https://suguruquest1.github.io/"><meta property="og:image" content="https://suguruquest1.github.io/images/apercu.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,7 +13,7 @@
 @font-face{font-family:Droit;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMoAA8AAAAABngAAALOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDKgcgGw4FQC4KbGPi2DCLmyuDTV8Hz0jbp4d4+O/od9+b+euCLat1PNt0o1W4LLBOBFmcFScSFgcyP9nlvw3ETarzIiLnoLlA7uLyqhQl6DJd8gUC8vbbkl0YWZjVBSWSZF2ejicZpJ7FpeQxdXH+D91MC7QNchZBqGtQQkuzoosOOAysgNY2qF+09QEf6NWbLwU5d/2tRzoBgTEghdAVAkMbPBBzfGouGKnQAgJDR0R0GZ+z29vqleBxVjWqwYM9BTV+ZyHok3VFgYsisQEb8sGExR1fj+kAXyZn5b2NqG94AAE5xG/YoSuEvsAagQ06l0TaSOghBUTOBwAkCtZ0Bdb0HAN9fYlzcc5aU+w41D7bBg23K7qKqiPE3wz0wBQTvABvAFRAEVIqssvG43Ed98fg6pPnQxzK/b2JRWfyCqNyRK6IvlsTsxj1hk0Tk1FnZmzioSjjuc01yaTmmeRnX66XRN+V6cQFlHNzwCzx4F8H4D8FhIbxzw8MCyhX++Xof/uX1lfmUfy8iuCBH66Mms/fDTUZ/MUt53p98P9D0mvpYXZ1cnX2dSnMt405f0W7ni1xbThvVrs8KslzCfxxjzse1cPjdFPUNIc3o0fdETFNiWDiuTj+PqddX9ECCMTTJAjNbK+wDP2MdMsf/JxMDwJ+b9LXYQVl0X1DV4LgIznl2Me8U4BgQUn3kCRuspU0v0Kg55AuCNgaeKQrmgHeQQTC0DtIUx9o2UGrgI47h0hXeFGNw8ZJxcA8cMTANNrUk5GQakRi0VgsUi4phJRHrRrWRK0WUouUqR4mh9ScW47SpJEUVq8BiVNvqZFGg2AUioSM09SkmkgNTJUfwzAJJUQMU4PTgEq+leCKlessZ0MkmihVqZcPqS2rcEskhkgAGiOEhFgjDFNqUIImEkSEFUikFtLMD58EUosVJECQWmUKoHf5qRyIikw0TKmWLtDoGQAAAA==) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 @font-face{font-family:Droit;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAL0AA8AAAAABmAAAAKdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDFAcgG/gEERWczwh+JNixkN9hNHig+WcPnked9r4ku47stD0ixAkQp2w3KwAW9Oy268lZ4xpuAAVTcL6brx1oFMhZBIknNJb2EliaFZ1doGFgBbS0DOam+t++2Dd3tYmP1DTrHMlLaQACRACAQhB8BAEs2cmJ1G/YvD0BBsA5AEAAS3FKorn70vebMnY4OYf3GT+SnDuAYqNeqet4oJaqzkAzH0d6UlY6YZiaDbes0xJ2U5eH+qcLMQnJCQiAqqYSQG40ghAgQHoEyI6aNGjweDGAQgDEqusAKEAD6dEIkB5DZSAgQAF1acBD5xpxz+FuuRuQAJUCH43BQxDnSAEgCYBkIA4sAQ4BAAYA0AgKhUali8WiyERBpJQZV+q1l9mvXtlkL75M1d7F9VTmPLGRhDnnprWhl0JEvEeikKlhexsHdrAd0emlL2TOy3DZc2Y/iyvKcut/XWek31FGl67UsUqNSj1HVmyXLuEGV707lirWoXfVmb+jEtkKFepZgZW/8tsCOTcW+kfDxI7DT+af3Xh2/svDw+j06Z78O37oCUrIXu/J202HDi0b1Mv6DxFPc5UrUPZuiaJ3ypa9U7TEXROh823JtO/J2kNPjh8CAAHk3IQM8Y+2V0r1/4HW/wC+1lo5H+Bv++V1GoJup78j+CgABP5J0+MoIncAgrG17k5DMXRWGtavCJBEATQAgpbFGItGTAw4CREULCehIuAyrjFuBHp05DbmC00MkWTUxZ5bWj0A5kMZ+kENsijLsA9cOGRfbLK/+4d1iZH7q2Ha1AGWFZBBXeeVLQh+SOY1X/6HKfx1RD9xPczqSmhuk9RCOKbOvJYg6uiCamiYgcQbouT4Xo2YVDeRt3jZ5P9uqzG++5ctw/o/Tu5b9Ilhc9tl) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 </style>
-<link rel="stylesheet" href="polices.css?v=261226l">
+<link rel="stylesheet" href="polices.css?v=261226m">
 <script>if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { document.documentElement.classList.add('intro'); setTimeout(() => document.documentElement.classList.remove('intro'), 6000); }</script>
 <style>
 :root{color-scheme:light;--p:#08303a;--sea:#7fd9d0;--deep:#5cc7c0;--ink:#08303a;--key:#f6fffd;--keyside:#3ba7a3;--on:#08303a;--onink:#f6fffd;--err:#a80036;--line:#d3ece8}
@@ -351,15 +351,15 @@ textarea::placeholder,#nick::placeholder{color:inherit;opacity:.68}.sub{display:
 <div id="bar" role="alert" hidden><p></p><button></button></div>
 <style>@media(max-width:350px){#home h1{font-size:18px}#home #daily b,#home #versus b{font-size:15px;-webkit-hyphens:auto;hyphens:auto}.seg button{font-size:13px}#tools .tool{font-size:11px;letter-spacing:-.02em}}</style>
 <script>window.NUAGE = {"u":"https://ukrgxndkbqnexzgqzwsp.supabase.co","k":"sb_publishable_Tw-AU-JO6Cd-9pHxuS609Q_qDGTQaM2"};</script>
-<script src="site.js?v=261226l"></script>
-<script src="engine.js?v=261226l"></script>
-<script src="grilles.js?v=261226l"></script>
-<script src="langues.js?v=261226l"></script>
+<script src="site.js?v=261226m"></script>
+<script src="engine.js?v=261226m"></script>
+<script src="grilles.js?v=261226m"></script>
+<script src="langues.js?v=261226m"></script>
 <script>
 {
 const $ = i => document.getElementById(i), KEY = 'tectonic-v2';
 // À changer à chaque mise à jour, et l'adresse qui reçoit les avis (vide : le joueur partage ou copie son message)
-const VERSION = '1.0 (261226l)', ADRESSE = 'suguruquest1@gmail.com';
+const VERSION = '1.0 (261226m)', ADRESSE = 'suguruquest1@gmail.com';
 const DIRECT = !!window.ENVOI_DIRECT; // l'app iPhone (FeedbackSender) et le site hébergé (site.js) savent envoyer l'avis eux-mêmes
 const SITE = !!window.SITE; // jeu servi à sa propre adresse, voir build_site.py
 // Dans l'app iPhone, la page parle au téléphone (sauvegarde, vibrations, partage) ; sur le web, APP est null
@@ -1015,11 +1015,15 @@ function invite(did) { // le joueur choisit lui-même à qui il envoie
 const NUAGE = (APP || SITE) && window.NUAGE || null; let tallied = 0, tallying = false, seen1 = '';
 async function tally(now) {
   if (!NUAGE || tallying || navigator.onLine === false || Date.now() - tallied < (now ? 1500 : 15e3)) return; const L = duels().filter(d => Date.now() - d.t < 80 * 864e5).slice(0, 40); if (!L.length) return;
-  tallying = true; tallied = Date.now(); const stop = new AbortController(), t = setTimeout(() => stop.abort(), 10e3); let got = null;
+  tallying = true; tallied = Date.now(); let got = null;
   try {
     const envoi = L.filter(d => d.me && !d.sent).map(d => ({ d: d.did, c: d.c, l: LVS.indexOf(d.l), j: d.me[0], n: d.me[1], s: d.me[2], e: d.me[3], h: d.me[4], t: d.me[5] }));
-    const r = await fetch(NUAGE.u + '/rest/v1/rpc/duels_sync', { method: 'POST', headers: { apikey: NUAGE.k, 'Content-Type': 'application/json' }, body: JSON.stringify({ envoi, ids: L.map(d => d.did) }), signal: stop.signal }); if (r.ok) got = await r.json();
-  } catch {} finally { clearTimeout(t); tallying = false; }
+    const body = JSON.stringify({ envoi, ids: L.map(d => d.did) });
+    for (let i = 0; i < 2 && !got; i++) { // réseau capricieux : un second essai aussitôt
+      if (i) await new Promise(f => setTimeout(f, 1500)); const stop = new AbortController(), t = setTimeout(() => stop.abort(), 8e3);
+      try { const r = await fetch(NUAGE.u + '/rest/v1/rpc/duels_sync', { method: 'POST', headers: { apikey: NUAGE.k, 'Content-Type': 'application/json' }, body, signal: stop.signal }); if (!r.ok) break; got = await r.json(); } catch {} finally { clearTimeout(t); }
+    }
+  } catch {} tallying = false;
   if (!got || typeof got !== 'object') return; let any = false; const news = [], mine = items.pid?.ids || [];
   for (const { did } of L) {
     const o = got[did], D = items['u' + did]; if (!o || D?.k !== 'd' || o.c !== D.c) continue; const had = new Set(D.res.map(a => a[0])), R = ranked(o.r), add = R.filter(a => !had.has(a[0])), v = R.some(a => mine.includes(a[0])); if (!add.length && !(v && !D.v)) continue;
