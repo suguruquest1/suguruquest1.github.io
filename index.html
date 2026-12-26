@@ -5,7 +5,7 @@
 <meta name="description" content="Le jeu de chiffres Suguru en couleurs : quatre niveaux, une grille du jour et des indices qui expliquent. Gratuit, sans pub, sans compte.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#7fd9d0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#06343c" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest?v=261226q"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226q"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226q">
+<link rel="manifest" href="manifest.webmanifest?v=261226r"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226r"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226r">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suguru Quest"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website"><meta property="og:title" content="Suguru Quest"><meta property="og:description" content="Le jeu de chiffres en couleurs. Gratuit, sans pub, sans compte."><meta property="og:url" content="https://suguruquest1.github.io/"><meta property="og:image" content="https://suguruquest1.github.io/images/apercu.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,7 +13,7 @@
 @font-face{font-family:Droit;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMoAA8AAAAABngAAALOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDKgcgGw4FQC4KbGPi2DCLmyuDTV8Hz0jbp4d4+O/od9+b+euCLat1PNt0o1W4LLBOBFmcFScSFgcyP9nlvw3ETarzIiLnoLlA7uLyqhQl6DJd8gUC8vbbkl0YWZjVBSWSZF2ejicZpJ7FpeQxdXH+D91MC7QNchZBqGtQQkuzoosOOAysgNY2qF+09QEf6NWbLwU5d/2tRzoBgTEghdAVAkMbPBBzfGouGKnQAgJDR0R0GZ+z29vqleBxVjWqwYM9BTV+ZyHok3VFgYsisQEb8sGExR1fj+kAXyZn5b2NqG94AAE5xG/YoSuEvsAagQ06l0TaSOghBUTOBwAkCtZ0Bdb0HAN9fYlzcc5aU+w41D7bBg23K7qKqiPE3wz0wBQTvABvAFRAEVIqssvG43Ed98fg6pPnQxzK/b2JRWfyCqNyRK6IvlsTsxj1hk0Tk1FnZmzioSjjuc01yaTmmeRnX66XRN+V6cQFlHNzwCzx4F8H4D8FhIbxzw8MCyhX++Xof/uX1lfmUfy8iuCBH66Mms/fDTUZ/MUt53p98P9D0mvpYXZ1cnX2dSnMt405f0W7ni1xbThvVrs8KslzCfxxjzse1cPjdFPUNIc3o0fdETFNiWDiuTj+PqddX9ECCMTTJAjNbK+wDP2MdMsf/JxMDwJ+b9LXYQVl0X1DV4LgIznl2Me8U4BgQUn3kCRuspU0v0Kg55AuCNgaeKQrmgHeQQTC0DtIUx9o2UGrgI47h0hXeFGNw8ZJxcA8cMTANNrUk5GQakRi0VgsUi4phJRHrRrWRK0WUouUqR4mh9ScW47SpJEUVq8BiVNvqZFGg2AUioSM09SkmkgNTJUfwzAJJUQMU4PTgEq+leCKlessZ0MkmihVqZcPqS2rcEskhkgAGiOEhFgjDFNqUIImEkSEFUikFtLMD58EUosVJECQWmUKoHf5qRyIikw0TKmWLtDoGQAAAA==) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 @font-face{font-family:Droit;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAL0AA8AAAAABmAAAAKdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDFAcgG/gEERWczwh+JNixkN9hNHig+WcPnked9r4ku47stD0ixAkQp2w3KwAW9Oy268lZ4xpuAAVTcL6brx1oFMhZBIknNJb2EliaFZ1doGFgBbS0DOam+t++2Dd3tYmP1DTrHMlLaQACRACAQhB8BAEs2cmJ1G/YvD0BBsA5AEAAS3FKorn70vebMnY4OYf3GT+SnDuAYqNeqet4oJaqzkAzH0d6UlY6YZiaDbes0xJ2U5eH+qcLMQnJCQiAqqYSQG40ghAgQHoEyI6aNGjweDGAQgDEqusAKEAD6dEIkB5DZSAgQAF1acBD5xpxz+FuuRuQAJUCH43BQxDnSAEgCYBkIA4sAQ4BAAYA0AgKhUali8WiyERBpJQZV+q1l9mvXtlkL75M1d7F9VTmPLGRhDnnprWhl0JEvEeikKlhexsHdrAd0emlL2TOy3DZc2Y/iyvKcut/XWek31FGl67UsUqNSj1HVmyXLuEGV707lirWoXfVmb+jEtkKFepZgZW/8tsCOTcW+kfDxI7DT+af3Xh2/svDw+j06Z78O37oCUrIXu/J202HDi0b1Mv6DxFPc5UrUPZuiaJ3ypa9U7TEXROh823JtO/J2kNPjh8CAAHk3IQM8Y+2V0r1/4HW/wC+1lo5H+Bv++V1GoJup78j+CgABP5J0+MoIncAgrG17k5DMXRWGtavCJBEATQAgpbFGItGTAw4CREULCehIuAyrjFuBHp05DbmC00MkWTUxZ5bWj0A5kMZ+kENsijLsA9cOGRfbLK/+4d1iZH7q2Ha1AGWFZBBXeeVLQh+SOY1X/6HKfx1RD9xPczqSmhuk9RCOKbOvJYg6uiCamiYgcQbouT4Xo2YVDeRt3jZ5P9uqzG++5ctw/o/Tu5b9Ilhc9tl) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 </style>
-<link rel="stylesheet" href="polices.css?v=261226q">
+<link rel="stylesheet" href="polices.css?v=261226r">
 <script>if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { document.documentElement.classList.add('intro'); setTimeout(() => document.documentElement.classList.remove('intro'), 6000); }</script>
 <style>
 :root{color-scheme:light;--p:#08303a;--sea:#7fd9d0;--deep:#5cc7c0;--ink:#08303a;--key:#f6fffd;--keyside:#3ba7a3;--on:#08303a;--onink:#f6fffd;--err:#a80036;--line:#d3ece8}
@@ -367,15 +367,15 @@ textarea::placeholder,#nick::placeholder{color:inherit;opacity:.68}.sub{display:
 <div id="bar" role="alert" hidden><p></p><button></button></div>
 <style>@media(max-width:350px){#home h1{font-size:18px}#home #daily b,#home #versus b{font-size:15px;-webkit-hyphens:auto;hyphens:auto}.seg button{font-size:13px}#tools .tool{font-size:11px;letter-spacing:-.02em}}</style>
 <script>window.NUAGE = {"u":"https://ukrgxndkbqnexzgqzwsp.supabase.co","k":"sb_publishable_Tw-AU-JO6Cd-9pHxuS609Q_qDGTQaM2"};</script>
-<script src="site.js?v=261226q"></script>
-<script src="engine.js?v=261226q"></script>
-<script src="grilles.js?v=261226q"></script>
-<script src="langues.js?v=261226q"></script>
+<script src="site.js?v=261226r"></script>
+<script src="engine.js?v=261226r"></script>
+<script src="grilles.js?v=261226r"></script>
+<script src="langues.js?v=261226r"></script>
 <script>
 {
 const $ = i => document.getElementById(i), KEY = 'tectonic-v2';
 // À changer à chaque mise à jour, et l'adresse qui reçoit les avis (vide : le joueur partage ou copie son message)
-const VERSION = '1.0 (261226q)', ADRESSE = 'suguruquest1@gmail.com';
+const VERSION = '1.0 (261226r)', ADRESSE = 'suguruquest1@gmail.com';
 const DIRECT = !!window.ENVOI_DIRECT; // l'app iPhone (FeedbackSender) et le site hébergé (site.js) savent envoyer l'avis eux-mêmes
 const SITE = !!window.SITE; // jeu servi à sa propre adresse, voir build_site.py
 // Dans l'app iPhone, la page parle au téléphone (sauvegarde, vibrations, partage) ; sur le web, APP est null
@@ -758,6 +758,7 @@ function feats(stay) {
   $('slots').innerHTML = Array.from({ length: CAP }, (_, i) => `<i class="${i < L.bal ? 'on' : ''}">${BULB}</i>`).join('');
   $('jok').innerHTML = Array.from({ length: JCAP }, (_, i) => `<i class="${i < L.jok ? 'on' : ''}">${JOK}</i>`).join('') + `<p><b>${plural(L.jok, 'joker')}</b><br>${tx`Annule une erreur dans la partie de ton choix.`}</p>`;
   wall(L, stay === true);
+  setTimeout(() => brew(), 50);
 }
 // Défis : ceux en cours (les plus avancés d'abord) ou ceux déjà réussis (les gains à collecter d'abord)
 let won = false;
@@ -1187,17 +1188,26 @@ async function door() {
 }
 // Code de transfert : toutes les parties, contrôlées à l'arrivée comme n'importe quelle sauvegarde
 const CODE = 'PLAQUES1:', pack = t => btoa(Array.from(new TextEncoder().encode(t), c => String.fromCharCode(c)).join('')), unpack = t => new TextDecoder().decode(Uint8Array.from(atob(t), c => c.charCodeAt(0)));
+// Un texte « MOT:… » est pris pour une adresse par l'iPhone, qui le réécrit en le collant (« plaques1:… ») : d'où un point, et une lecture tolérante
+let coded = ['', '']; // code compressé préparé d'avance : Safari n'accepte de copier que pendant le toucher
+const brew = (t = save1()) => { if (coded[0] !== t) zip(t).then(c => coded = [t, 'SUGURU2.' + c.slice(9)], () => {}); return t; };
+const encode = () => { const t = brew(); return coded[0] === t ? coded[1] : 'SUGURU1.' + pack(t); };
+async function decode(t) {
+  t = t.replace(/[^\x21-\x7e]+/g, ''); if (/%[0-9a-f]{2}/i.test(t)) try { t = decodeURIComponent(t); } catch {}
+  const cut = t.split(/(?:plaques|suguru)([12])[:.]/i), out = []; if (cut.length < 2) cut.push(/^H4sI/.test(t) ? '2' : '1', t);
+  for (let i = 1; i < cut.length; i += 2) try { const b = cut[i + 1].replace(/[^\w+/-]/g, ''), s = cut[i] === '2' ? await unzip(b) : unpack(b.replace(/-/g, '+').replace(/_/g, '/')), o = JSON.parse(s); if (o && typeof o === 'object') out.push(s); } catch {}
+  return out;
+}
 $('mout').onclick = () => {
-  const t = CODE + pack(save1()), ok = () => $('mmsg').textContent = tx`Code copié. Colle-le dans l’autre version du jeu.`;
+  const t = encode(), ok = () => $('mmsg').textContent = tx`Code copié. Colle-le dans l’autre version du jeu.`;
   if (APP) { natif('copie', t); return ok(); }
   const no = () => { $('min').value = t; $('min').select(); $('mmsg').textContent = tx`Copie le texte sélectionné ci-dessus.`; };
   navigator.clipboard ? navigator.clipboard.writeText(t).then(ok, no) : no();
 };
-$('mgo').onclick = () => {
-  const t = $('min').value.replace(/\s+/g, ''), count = () => Object.values(items).filter(o => o.k === 'r' || o.k === 'g').length, n = count(); let s = null;
-  try { if (t.startsWith(CODE)) s = unpack(t.slice(CODE.length)); JSON.parse(s); } catch { s = null; }
-  if (!s) return $('mmsg').textContent = tx`Ce code n’est pas valide. Copie-le en entier.`;
-  absorb(s); tune(); store(); push(); feats(true); $('min').value = '';
+$('mgo').onclick = async () => {
+  const count = () => Object.values(items).filter(o => o.k === 'r' || o.k === 'g').length, n = count(), L = await decode($('min').value); $('min').value = '';
+  if (!L.length) return $('mmsg').textContent = tx`Ce code n’est pas complet. Copie-le à nouveau, puis colle-le ici.`;
+  L.forEach(absorb); tune(); store(); push(); feats(true);
   const m = count() - n; $('mmsg').textContent = m > 1 ? tx`${m} parties ajoutées.` : m ? tx`${m} partie ajoutée.` : tx`Tout était déjà là.`;
 };
 // Fenêtre du profil : on essaie sur une copie, rien n'est gardé avant « Enregistrer »
@@ -1377,7 +1387,8 @@ const gate = {};
 const NOTES = [
   { n: 8, d: '2026-12-26', l: [
     [5, 'M5.500 3.500h4a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zM14.500 12.500h4a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2z', 'Les cases éclairées', 'Elles ne peuvent pas avoir le même chiffre que ta case. On les voit mieux sur le beige, et elles s’éteignent en Difficile et Extrême. À régler comme tu veux.'],
-    [0, 'M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10H9', 'Des boutons plus clairs', 'Annuler, Vider la case, Notes : le jeu t’explique chacun la première fois. Tout est aussi dans les règles.']] },
+    [0, 'M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10H9', 'Des boutons plus clairs', 'Annuler, Vider la case, Notes : le jeu t’explique chacun la première fois. Tout est aussi dans les règles.'],
+    [3, 'M4 9h14l-4-4M20 15H6l4 4', 'Transfert de progression réparé', 'Sur iPhone, un code collé était parfois refusé. Il passe maintenant, et il est bien plus court.']] },
   { n: 7, d: '2026-12-26', l: [
     [1, 'M4 19c4 0 5-3 8-6s4-6 8-6M16 4.500 20 7l-2.500 4', 'Moyen et Difficile en douceur', 'Leurs premières grilles donnent plus de chiffres, puis la difficulté monte peu à peu.'],
     [4, 'M9 18h6M10 21h4M8.500 15C6.500 13.500 5.500 11.700 5.500 9.500a6.500 6.500 0 0 1 13 0c0 2.200-1 4-3 5.500z', 'Plus d’indices', '10, 7 puis 5 indices offerts sur tes trois premières grilles Moyen. Et quand tu n’en as plus, touche « Indice » pour voir où en trouver.']] },
