@@ -2,4 +2,4 @@
 
 Jeu de chiffres Suguru, à jouer ici : https://suguruquest1.github.io/
 
-Version 261226g. Les polices Unbounded et Figtree sont sous licence SIL Open Font (dossier `licences`).
+Version 261226h. Les polices Unbounded et Figtree sont sous licence SIL Open Font (dossier `licences`).
