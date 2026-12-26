@@ -5,7 +5,7 @@
 <meta name="description" content="Le jeu de chiffres Suguru en couleurs : quatre niveaux, une grille du jour et des indices qui expliquent. Gratuit, sans pub, sans compte.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#7fd9d0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#06343c" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest?v=261226h"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226h"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226h">
+<link rel="manifest" href="manifest.webmanifest?v=261226i"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261226i"><link rel="apple-touch-icon" href="images/icone-180.png?v=261226i">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suguru Quest"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website"><meta property="og:title" content="Suguru Quest"><meta property="og:description" content="Le jeu de chiffres en couleurs. Gratuit, sans pub, sans compte."><meta property="og:url" content="https://suguruquest1.github.io/"><meta property="og:image" content="https://suguruquest1.github.io/images/apercu.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,7 +13,7 @@
 @font-face{font-family:Droit;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMoAA8AAAAABngAAALOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDKgcgGw4FQC4KbGPi2DCLmyuDTV8Hz0jbp4d4+O/od9+b+euCLat1PNt0o1W4LLBOBFmcFScSFgcyP9nlvw3ETarzIiLnoLlA7uLyqhQl6DJd8gUC8vbbkl0YWZjVBSWSZF2ejicZpJ7FpeQxdXH+D91MC7QNchZBqGtQQkuzoosOOAysgNY2qF+09QEf6NWbLwU5d/2tRzoBgTEghdAVAkMbPBBzfGouGKnQAgJDR0R0GZ+z29vqleBxVjWqwYM9BTV+ZyHok3VFgYsisQEb8sGExR1fj+kAXyZn5b2NqG94AAE5xG/YoSuEvsAagQ06l0TaSOghBUTOBwAkCtZ0Bdb0HAN9fYlzcc5aU+w41D7bBg23K7qKqiPE3wz0wBQTvABvAFRAEVIqssvG43Ed98fg6pPnQxzK/b2JRWfyCqNyRK6IvlsTsxj1hk0Tk1FnZmzioSjjuc01yaTmmeRnX66XRN+V6cQFlHNzwCzx4F8H4D8FhIbxzw8MCyhX++Xof/uX1lfmUfy8iuCBH66Mms/fDTUZ/MUt53p98P9D0mvpYXZ1cnX2dSnMt405f0W7ni1xbThvVrs8KslzCfxxjzse1cPjdFPUNIc3o0fdETFNiWDiuTj+PqddX9ECCMTTJAjNbK+wDP2MdMsf/JxMDwJ+b9LXYQVl0X1DV4LgIznl2Me8U4BgQUn3kCRuspU0v0Kg55AuCNgaeKQrmgHeQQTC0DtIUx9o2UGrgI47h0hXeFGNw8ZJxcA8cMTANNrUk5GQakRi0VgsUi4phJRHrRrWRK0WUouUqR4mh9ScW47SpJEUVq8BiVNvqZFGg2AUioSM09SkmkgNTJUfwzAJJUQMU4PTgEq+leCKlessZ0MkmihVqZcPqS2rcEskhkgAGiOEhFgjDFNqUIImEkSEFUikFtLMD58EUosVJECQWmUKoHf5qRyIikw0TKmWLtDoGQAAAA==) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 @font-face{font-family:Droit;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAL0AA8AAAAABmAAAAKdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDFAcgG/gEERWczwh+JNixkN9hNHig+WcPnked9r4ku47stD0ixAkQp2w3KwAW9Oy268lZ4xpuAAVTcL6brx1oFMhZBIknNJb2EliaFZ1doGFgBbS0DOam+t++2Dd3tYmP1DTrHMlLaQACRACAQhB8BAEs2cmJ1G/YvD0BBsA5AEAAS3FKorn70vebMnY4OYf3GT+SnDuAYqNeqet4oJaqzkAzH0d6UlY6YZiaDbes0xJ2U5eH+qcLMQnJCQiAqqYSQG40ghAgQHoEyI6aNGjweDGAQgDEqusAKEAD6dEIkB5DZSAgQAF1acBD5xpxz+FuuRuQAJUCH43BQxDnSAEgCYBkIA4sAQ4BAAYA0AgKhUali8WiyERBpJQZV+q1l9mvXtlkL75M1d7F9VTmPLGRhDnnprWhl0JEvEeikKlhexsHdrAd0emlL2TOy3DZc2Y/iyvKcut/XWek31FGl67UsUqNSj1HVmyXLuEGV707lirWoXfVmb+jEtkKFepZgZW/8tsCOTcW+kfDxI7DT+af3Xh2/svDw+j06Z78O37oCUrIXu/J202HDi0b1Mv6DxFPc5UrUPZuiaJ3ypa9U7TEXROh823JtO/J2kNPjh8CAAHk3IQM8Y+2V0r1/4HW/wC+1lo5H+Bv++V1GoJup78j+CgABP5J0+MoIncAgrG17k5DMXRWGtavCJBEATQAgpbFGItGTAw4CREULCehIuAyrjFuBHp05DbmC00MkWTUxZ5bWj0A5kMZ+kENsijLsA9cOGRfbLK/+4d1iZH7q2Ha1AGWFZBBXeeVLQh+SOY1X/6HKfx1RD9xPczqSmhuk9RCOKbOvJYg6uiCamiYgcQbouT4Xo2YVDeRt3jZ5P9uqzG++5ctw/o/Tu5b9Ilhc9tl) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 </style>
-<link rel="stylesheet" href="polices.css?v=261226h">
+<link rel="stylesheet" href="polices.css?v=261226i">
 <script>if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { document.documentElement.classList.add('intro'); setTimeout(() => document.documentElement.classList.remove('intro'), 6000); }</script>
 <style>
 :root{color-scheme:light;--p:#08303a;--sea:#7fd9d0;--deep:#5cc7c0;--ink:#08303a;--key:#f6fffd;--keyside:#3ba7a3;--on:#08303a;--onink:#f6fffd;--err:#a80036;--line:#d3ece8}
@@ -350,15 +350,15 @@ textarea::placeholder,#nick::placeholder{color:inherit;opacity:.68}.sub{display:
 <dialog id="end" aria-labelledby="et"><h2 id="et">Grille terminée</h2><p id="endt"></p><div id="gain"></div><div class="act"><button class="go" id="collect" style="flex:1 0 100%"></button><button class="go" id="again" style="flex:1 0 100%">Nouvelle grille</button><button class="no" id="endhome" style="flex:1">Accueil</button><button class="no" data-close style="flex:1">Voir la grille</button></div></dialog>
 <div id="bar" role="alert" hidden><p></p><button></button></div>
 <style>@media(max-width:350px){#home h1{font-size:18px}#home #daily b,#home #versus b{font-size:15px;-webkit-hyphens:auto;hyphens:auto}.seg button{font-size:13px}#tools .tool{font-size:11px;letter-spacing:-.02em}}</style>
-<script src="site.js?v=261226h"></script>
-<script src="engine.js?v=261226h"></script>
-<script src="grilles.js?v=261226h"></script>
-<script src="langues.js?v=261226h"></script>
+<script src="site.js?v=261226i"></script>
+<script src="engine.js?v=261226i"></script>
+<script src="grilles.js?v=261226i"></script>
+<script src="langues.js?v=261226i"></script>
 <script>
 {
 const $ = i => document.getElementById(i), KEY = 'tectonic-v2';
 // À changer à chaque mise à jour, et l'adresse qui reçoit les avis (vide : le joueur partage ou copie son message)
-const VERSION = '1.0 (261226h)', ADRESSE = 'suguruquest1@gmail.com';
+const VERSION = '1.0 (261226i)', ADRESSE = 'suguruquest1@gmail.com';
 const DIRECT = !!window.ENVOI_DIRECT; // l'app iPhone (FeedbackSender) et le site hébergé (site.js) savent envoyer l'avis eux-mêmes
 const SITE = !!window.SITE; // jeu servi à sa propre adresse, voir build_site.py
 // Dans l'app iPhone, la page parle au téléphone (sauvegarde, vibrations, partage) ; sur le web, APP est null
@@ -605,7 +605,7 @@ function merge(k, o) {
   const [a, b] = newer(o, m) ? [o, m] : [m, o];
   if (a.k === 'k' && b.k === 'k') { const c = union(a.c, b.c); items[k] = heap(c) > heap(a.c) ? { ...a, c, upd: stamp(a.upd) } : a; }
   else if (a.k === 'i' && b.k === 'i') items[k] = { ...a, ids: [...new Set([...a.ids, ...b.ids])].slice(0, 20) };
-  else if (a.k === 'd' && b.k === 'd') { const res = ranked([...a.res, ...b.res]); items[k] = res.length > a.res.length ? { ...a, res, upd: stamp(a.upd) } : a; }
+  else if (a.k === 'd' && b.k === 'd') { const res = ranked([...a.res, ...b.res]); items[k] = res.length > a.res.length || b.q && !a.q ? { ...a, res, ...(a.q || b.q ? { q: 1 } : {}), upd: stamp(a.upd) } : a; }
   else if (a.k === 'r' && b.k === 'r') { const cl = union(a.cl, b.cl), rk = a.rk ?? b.rk; items[k] = heap(cl) > heap(a.cl) || rk !== a.rk ? { ...a, cl, rk, upd: stamp(a.upd) } : a; }
   else if (a.k === 'g' && b.k === 'g' && strict(a) && b.sec > a.sec) items[k] = { ...b, upd: stamp(a.upd) }; // grille du jour : le chrono le plus avancé fait foi
   else items[k] = a;
@@ -635,7 +635,7 @@ function clean(o) {
   if (o.k === 'k') return { ...b, c: takes(o.c) };
   if (o.k === 't') return b;
   if (o.k === 'i') { const l = (Array.isArray(o.ids) ? o.ids : []).filter(v => ID6.test(v)); return l.length ? { ...b, ids: [...new Set(l)].slice(0, 20) } : null; }
-  if (o.k === 'd') return LV[o.l] && SUM.test(o.c) ? { ...b, l: o.l, c: o.c, res: ranked(o.res) } : null;
+  if (o.k === 'd') return LV[o.l] && SUM.test(o.c) ? { ...b, l: o.l, c: o.c, res: ranked(o.res), ...(o.q === 1 ? { q: 1 } : {}) } : null;
   if (o.k === 'x') return { ...b, ...spent };
   if (o.k === 'c') { const c = { ...b, ...DEF, pt: [] }; if (int(o.tips, 0, 10)) c.tips = o.tips; for (const k in OPTS) if (OPTS[k][2].some(v => v[0] === o[k])) c[k] = o[k]; return c; }
   if (o.day != null && !okDay(o.day)) return null; const day = { ...(o.day != null ? { day: o.day } : {}), ...(int(o.no, 1, 9999) ? { no: o.no } : {}), ...(o.re === 1 ? { re: 1 } : {}), ...(ID8.test(o.du) ? { du: o.du } : {}), ...(o.k === 'g' && int(o.at, T0, T1) ? { at: o.at } : {}) };
@@ -976,7 +976,7 @@ const hash = t => { let h = 2166136261; for (const c of t) h = Math.imul(h ^ c.c
 const url64 = t => pack(t).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), un64 = t => unpack(t.replace(/-/g, '+').replace(/_/g, '/'));
 let called = '', lostLink = false, pend = null, lev = 'moyen'; // called = défi reçu à montrer ; pend = défi dont on lit les règles
 const whoami = () => { if (!items.pid) items.pid = { k: 'i', upd: stamp(), ids: [rand(6)] }; return items.pid.ids[0]; };
-function duel(did) { const D = items['u' + did]; if (D?.k !== 'd') return null; const w = items['w' + did], mine = items.pid?.ids || [], me = D.res.find(a => mine.includes(a[0])), him = D.res.filter(a => a !== me && !mine.includes(a[0])); return { did, l: D.l, c: D.c, me, him, best: him[0], run: !me && w?.k === 'g' ? w : null, t: D.upd }; }
+function duel(did) { const D = items['u' + did]; if (D?.k !== 'd') return null; const w = items['w' + did], mine = items.pid?.ids || [], me = D.res.find(a => mine.includes(a[0])), him = D.res.filter(a => a !== me && !mine.includes(a[0])); return { did, l: D.l, c: D.c, me, him, best: him[0], run: !me && w?.k === 'g' ? w : null, quit: !me && !!D.q, t: D.upd }; }
 const duels = () => Object.keys(items).filter(k => k[0] === 'u' && ID8.test(k.slice(1))).map(k => duel(k.slice(1))).filter(Boolean).sort((a, b) => b.t - a.t);
 const gap = d => d.best[2] - d.me[2], verb = d => !d.best ? tx`Ton défi est prêt !` : gap(d) > 0 ? tx`Gagné !` : gap(d) < 0 ? tx`Perdu !` : tx`Égalité !`;
 function duelGrid(did, l) { let p = null; for (let i = 0; !p && i < 50; i++) p = Tectonic.generate(l, hash(did) + i | 0); if (p) p.col = paint(Tectonic.geometry(p.C, p.R, p.reg).zones, p.reg, p.C, p.R); return p; }
@@ -986,7 +986,8 @@ function seal(did, o) { const D = items['u' + did], e = Math.min(299, o.e), h = 
 function receive(t) { // lit un lien de défi ; rend son numéro, ou '' s'il est abîmé
   const m = /duel=([\w-]{8,3000})z(?![\w-])/.exec(t); let a = null; try { a = JSON.parse(un64(m[1])); } catch {} if (!Array.isArray(a)) return '';
   const [i, did, c, res] = a, l = LVS[i], R = ranked(res), k = 'u' + did, D = items[k]; if (!l || !ID8.test(did) || !SUM.test(c) || !R.length) return '';
-  if (D?.k === 'd' && D.c !== c) return did; items[k] = { k: 'd', upd: stamp(D?.upd), l, c, res: ranked([...(D?.k === 'd' ? D.res : []), ...R]) }; store(); push(); return did;
+  if (D?.k === 'd' && D.c !== c) return did; const w = items['w' + did], q = D?.q || w?.k === 'x'; // grille déjà vue : pas de second essai, même si le duel a quitté la liste
+  items[k] = { k: 'd', upd: stamp(D?.upd), l, c, res: ranked([...(D?.k === 'd' ? D.res : []), ...R]), ...(q ? { q: 1 } : {}) }; if (w?.k === 'r' && !duel(did).me) seal(did, w); store(); push(); return did;
 }
 const link = d => { const R = ranked([...d.him, d.me]), keep = R.slice(0, 8); if (!keep.includes(R.find(a => a[0] === d.me[0]))) keep[7] = d.me; return MAISON + '#duel=' + url64(JSON.stringify([LVS.indexOf(d.l), d.did, d.c, keep])) + 'z'; };
 function invite(did) { // le joueur choisit lui-même à qui il envoie
@@ -997,12 +998,12 @@ function invite(did) { // le joueur choisit lui-même à qui il envoie
   navigator.share ? navigator.share({ text: t }).then(() => sent(tx`C’est envoyé !` + after), e => { if (e?.name !== 'AbortError') copy(); }) : copy();
 }
 function versus() { // carte de l'accueil
-  const b = $('versus'); b.hidden = OLD; if (OLD) return; const L = duels(), run = L.find(d => d.run), todo = L.find(d => !d.me && !d.run && d.best), x = run || todo; b.dataset.d = x ? x.did : '';
+  const b = $('versus'); b.hidden = OLD; if (OLD) return; const L = duels(), run = L.find(d => d.run), todo = L.find(d => !d.me && !d.run && !d.quit && d.best), x = run || todo; b.dataset.d = x ? x.did : '';
   b.innerHTML = `<span class="cal">VS</span><span><b>${run ? tx`Duel en cours` : todo ? tx`${esc(todo.best[1])} te défie` : tx`Duel`}</b>${run ? tx`Le chrono tourne !` : todo ? tx`${LV[todo.l].n}, ${fmt(todo.best[2])} à battre` : tx`Défie un ami sur la même grille`}</span><span class="go">${run ? tx`Reprendre` : todo ? tx`Jouer` : tx`Défier`}</span>`;
 }
 function stage(title, html) { $('duh').textContent = title.replace(/ ([?!:])/g, '\u00a0$1'); $('dub').innerHTML = html.replace(/ ([?!:])(?=\s|<)/g, '\u00a0$1'); if (!$('duo').open) $('duo').showModal(); $('duo').scrollTop = 0; $('duh').focus(); }
 function arena() { // créer un défi, retrouver les autres
-  if (!isOpen(lev)) lev = 'moyen'; const L = duels().slice(0, 30), T = { wait: '', todo: 1, win: 3, lose: 0, tie: 4 }, state = d => d.run ? ['todo', tx`En cours`] : !d.me ? ['todo', tx`À jouer`] : !d.best ? ['wait', tx`En attente`] : gap(d) > 0 ? ['win', tx`Gagné`] : gap(d) < 0 ? ['lose', tx`Perdu`] : ['tie', tx`Égalité`];
+  if (!isOpen(lev)) lev = 'moyen'; const L = duels().slice(0, 30), T = { wait: '', todo: 1, win: 3, lose: 0, tie: 4 }, state = d => d.run ? ['todo', tx`En cours`] : d.quit ? ['wait', tx`Abandonné`] : !d.me ? ['todo', tx`À jouer`] : !d.best ? ['wait', tx`En attente`] : gap(d) > 0 ? ['win', tx`Gagné`] : gap(d) < 0 ? ['lose', tx`Perdu`] : ['tie', tx`Égalité`];
   stage(tx`Duel`, `<p>${tx`Joue une grille, puis envoie-la à un ami ou à un groupe. Le meilleur temps gagne.`}</p><div class="seg" role="group" aria-label="${tx`Niveau du duel`}">${LVS.filter(isOpen).map(l => `<button data-lv="${l}" aria-pressed="${l === lev}">${LV[l].n}</button>`).join('')}</div><button class="go big" data-a="new">${tx`Créer un défi`}</button>`
     + (APP || POSED ? `<label class="lab" for="dul">${tx`On t’a envoyé un défi ?`}</label><input id="dul" class="area" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${tx`Colle le lien ici`}"><p class="note" id="dun" role="status" hidden></p>` : '')
     + (L.length ? `<h3>${tx`Mes duels`}</h3><ul class="runs">${L.map(d => { const [k, t] = state(d), c = T[k]; return `<li><button data-d="${d.did}"><b>${d.best ? d.him.slice(0, 3).map(a => esc(a[1])).join(', ') + (d.him.length > 3 ? ` +${d.him.length - 3}` : '') : tx`Mon défi`}</b><small>${!d.me && d.best ? tx`${LV[d.l].n}, ${fmt(d.best[2])} à battre` : LV[d.l].n + (d.me ? ', ' + fmt(d.me[2]) : '') + (d.best ? tx` contre ${fmt(d.best[2])}` : '')}</small><i${c === '' ? '' : ` style="${tone(c)}"`}>${t}</i></button></li>`; }).join('')}</ul>` : '')
@@ -1010,9 +1011,10 @@ function arena() { // créer un défi, retrouver les autres
 }
 function terms(did, l) { // les règles, avant que le chrono parte
   const d = did ? duel(did) : null, who = d?.best; if (did && !d) return arena(); pend = { did, l: d ? d.l : l }; const n = LV[pend.l].n;
+  if (d?.run) return stage(tx`Duel en cours`, `<p>${who ? tx`${n}, ${fmt(who[2])} à battre.` : tx`Niveau ${n}.`} ${tx`Le chrono tourne !`}</p><p class="note" id="dun" role="status" hidden></p><button class="go big" data-a="go">${tx`Reprendre`}</button><div class="act"><button class="no" data-a="quit" data-d="${did}">${tx`Abandonner`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
   stage(who ? tx`${who[1]} te défie !` : tx`Nouveau défi`, `<p>${who ? `${tx`${n}, ${fmt(who[2])} à battre.`}${d.him.length > 1 ? ' ' + tx`${d.him.length} joueurs ont déjà fini.` : ''}` : tx`Niveau ${n}. Tu joues d’abord, puis tu envoies la même grille.`}</p><ul class="laws">${[...$('dayr').querySelectorAll('li')].slice(0, 3).map(e => e.outerHTML).join('')}<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2.500 4L17 13H6"/></svg><span><b>${tx`Un seul essai`}</b>${tx`Le chrono continue même si tu quittes la grille.`}</span></li></ul>`
     + (alias() ? '' : `<label class="lab" for="dup">${tx`Ton pseudo`}</label><span class="sub">${tx`Tes adversaires le verront.`}</span><input id="dup" class="area" maxlength="16" autocomplete="off" autocapitalize="words" spellcheck="false">`)
-    + `<p class="note" id="dun" role="status" hidden></p><button class="go big" data-a="go">${d?.run ? tx`Reprendre` : tx`Commencer`}</button><div class="act"><button class="no" data-a="${did ? 'shut' : 'back'}">${tx`Plus tard`}</button>${did && !d.run && SITE && IOS && !POSED ? `<button class="no" data-a="carry">${tx`Jouer dans l’icône`}</button>` : ''}</div>`);
+    + `<p class="note" id="dun" role="status" hidden></p><button class="go big" data-a="go">${tx`Commencer`}</button><div class="act">${did ? `<button class="no" data-a="quit" data-d="${did}">${tx`Refuser`}</button><button class="no" data-a="back">${tx`Mes duels`}</button>` : ''}<button class="no" data-a="${did ? 'shut' : 'back'}">${tx`Plus tard`}</button>${did && SITE && IOS && !POSED ? `<button class="no" data-a="carry">${tx`Jouer dans l’icône`}</button>` : ''}</div>`);
 }
 function fight() {
   const tell = t => { $('dun').hidden = false; $('dun').textContent = t; }, n = alias() || nickname($('dup')?.value); if (!n) { tell(tx`Écris d’abord ton pseudo.`); return $('dup').focus(); }
@@ -1026,19 +1028,31 @@ function fight() {
 function count(n) { // 3, 2, 1 : la grille reste cachée jusqu'au départ
   const b = $('cd'), k = id, step = () => { if (id !== k || !n) return b.hidden = true; b.innerHTML = `<span class="badge" style="${tone([3, 1, 0][n - 1])}">${n}</span><p>${tx`Prêt ?`}</p>`; b.hidden = false; vibre('choix'); n--; setTimeout(step, 1000); }; step();
 }
+const board = (d, l) => `<ol class="tab">${l.map((a, i) => `<li${a[0] === d.me?.[0] ? ` class="me" style="${tone(LV[d.l].c)}"` : ''}><i>${i + 1}</i><span><b>${esc(a[1])}${a[0] === d.me?.[0] ? ` (${tx`toi`})` : ''}</b>${[a[3] && plural(a[3], 'erreur'), a[4] && plural(a[4], 'indice')].filter(Boolean).join(', ') || tx`sans faute`}</span><strong>${fmt(a[2])}</strong></li>`).join('')}</ol>`;
 function verdict(did) { // résultat, ou règles si je n'ai pas encore joué
-  const d = duel(did); if (!d) return arena(); if (!d.me) return terms(did);
+  const d = duel(did); if (!d) return arena(); if (d.quit) return stage(tx`Duel abandonné`, `<p>${tx`Il n’y a qu’un seul essai par grille. Propose une revanche !`}</p>${board(d, d.him)}<button class="go big" data-a="more" data-lv="${d.l}">${tx`Revanche`}</button><div class="act"><button class="no" data-a="quit" data-d="${did}">${tx`Retirer`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
+  if (!d.me) return terms(did);
   const all = ranked([...d.him, d.me]), at = all.findIndex(a => a[0] === d.me[0]) + 1, g = d.best && gap(d), last = d.best && all.every(a => a[5] <= d.me[5]), one = d.him.length === 1 && d.best[0], [won, lost] = one ? duels().reduce((s, x) => { const h = x.me && x.him.find(a => a[0] === one); if (h) { if (h[2] > x.me[2]) s[0]++; else if (h[2] < x.me[2]) s[1]++; } return s; }, [0, 0]) : [0, 0];
   const info = !d.best ? tx`Envoie-le à un ami ou à un groupe : chacun aura la même grille et un seul essai.` : (g > 0 ? tx`Tu bats ${esc(d.best[1])} de ${span(g)}.` : g < 0 ? tx`${esc(d.best[1])} te bat de ${span(-g)}.` : tx`Même temps que ${esc(d.best[1])} : il faut une revanche.`) + (all.length > 2 ? ' ' + tx`Tu es ${nth(at)} sur ${all.length}.` : '') + (won + lost > 1 ? ' ' + tx`Entre vous : ${won} à ${lost}.` : '');
   const send = big => `<button class="${big ? 'go big' : 'no'}" data-a="send" data-d="${did}">${!d.best ? tx`Envoyer le défi` : last ? tx`Envoyer mon résultat` : tx`Inviter un autre ami`}</button>`, more = big => `<button class="${big ? 'go big' : 'no'}" data-a="more" data-lv="${d.l}">${tx`Revanche`}</button>`;
-  stage(verb(d), `<p>${info}</p><ol class="tab">${all.map((a, i) => `<li${a[0] === d.me[0] ? ` class="me" style="${tone(LV[d.l].c)}"` : ''}><i>${i + 1}</i><span><b>${esc(a[1])}${a[0] === d.me[0] ? ` (${tx`toi`})` : ''}</b>${[a[3] && plural(a[3], 'erreur'), a[4] && plural(a[4], 'indice')].filter(Boolean).join(', ') || tx`sans faute`}</span><strong>${fmt(a[2])}</strong></li>`).join('')}</ol><p class="note" id="dun" role="status" hidden></p>${!d.best || last ? send(1) : more(1)}<div class="act">${!d.best ? '' : last ? more() : send()}<button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
+  stage(verb(d), `<p>${info}</p>${board(d, all)}<p class="note" id="dun" role="status" hidden></p>${!d.best || last ? send(1) : more(1)}<div class="act">${!d.best ? '' : last ? more() : send()}<button class="no" data-a="quit" data-d="${did}">${tx`Retirer`}</button><button class="no" data-a="back">${tx`Mes duels`}</button><button class="no" data-a="shut">${tx`Fermer`}</button></div>`);
+}
+// Quitter un duel : effacé s'il n'a été envoyé à personne, abandonné si la grille a été vue, refusé sinon. On confirme toujours.
+function leave(did) {
+  const d = duel(did); if (!d) return arena(); const [t, p, ok] = d.run ? [tx`Abandonner ce duel ?`, d.best ? tx`Tu n’as qu’un seul essai : tu ne pourras plus jouer cette grille.` : tx`Personne ne l’a encore reçu : il sera simplement effacé.`, tx`Abandonner`] : !d.me && !d.quit ? [tx`Refuser ce défi ?`, tx`Il disparaîtra de ta liste. Tu pourras encore changer d’avis avec le lien de ton ami.`, tx`Refuser`] : [tx`Retirer ce duel ?`, d.best && d.me ? tx`Il disparaîtra de ta liste et ne comptera plus dans le score entre vous.` : tx`Il disparaîtra de ta liste.`, tx`Retirer`];
+  stage(t, `<p>${p}</p><button class="go big" data-a="sure" data-d="${did}">${ok}</button><div class="act"><button class="no" data-a="keep" data-d="${did}">${tx`Annuler`}</button></div>`);
+}
+function sure(did) {
+  const d = duel(did), D = items['u' + did], w = items['w' + did]; if (!d) return arena(); const gone = o => ({ k: 'x', upd: stamp(o?.upd), pt: [], jt: [] });
+  if (d.run) items['w' + did] = gone(w); if (d.run && d.best) items['u' + did] = { ...D, q: 1, upd: stamp(D.upd) }; else items['u' + did] = gone(D);
+  store(); push(); if (!G) home(); d.run && d.best ? verdict(did) : arena();
 }
 const span = s => s < 60 ? s + ' s' : fmt(s);
 function answer() { const d = called, bad = lostLink; called = ''; lostLink = false; if (d) verdict(d); else if (bad) { arena(); const e = document.createElement('p'); e.className = 'note'; e.textContent = tx`Ce lien de défi est incomplet. Demande à ton ami de te le renvoyer.`; $('dub').prepend(e); } }
 $('versus').onclick = () => { const d = $('versus').dataset.d; d ? verdict(d) : arena(); };
 $('dub').onclick = e => {
   const b = e.target.closest('button'); if (!b) return; const { a, d, lv } = b.dataset;
-  if (a === 'shut') { $('duo').close(); if (!G) home(); } else if (a === 'back') arena(); else if (a === 'new') terms('', lev); else if (a === 'go') fight(); else if (a === 'send') invite(d); else if (a === 'more') terms('', lv);
+  if (a === 'shut') { $('duo').close(); if (!G) home(); } else if (a === 'back') arena(); else if (a === 'new') terms('', lev); else if (a === 'go') fight(); else if (a === 'send') invite(d); else if (a === 'quit') leave(d); else if (a === 'sure') sure(d); else if (a === 'keep') verdict(d); else if (a === 'more') terms('', lv);
   else if (a === 'carry') { const t = duel(pend.did), done = x => { $('dun').hidden = false; $('dun').textContent = x; }; navigator.clipboard ? navigator.clipboard.writeText(link({ ...t, me: t.best, him: t.him.slice(1) })).then(() => done(tx`Lien copié. Ouvre le jeu depuis son icône, touche « Duel » et colle-le.`), () => done(tx`Copie impossible ici`)) : done(tx`Copie impossible ici`); }
   else if (d) verdict(d); else if (lv) { lev = lv; $('dub').querySelectorAll('[data-lv]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
 };
@@ -1170,7 +1184,7 @@ $('avback').onclick = () => { form(); $('avt').focus(); };
 $('avmail').onclick = e => { if (empty()) return e.preventDefault(); $('avmail').href = whats(); done('mail', tx`Plus qu’à l’envoyer`, tx`Dans WhatsApp, choisis la personne qui t’a donné le jeu. Rien ne s’ouvre ? Reviens au message et copie-le.`); };
 $('avis').addEventListener('close', () => { if (!gone) return; gone = false; av = { t: 'idee', n: 0 }; $('avt').value = ''; try { localStorage.removeItem(DRAFT); } catch {} });
 $('torules').onclick = () => { $('prefs').close(); $('rules').showModal(); };
-$('back').onclick = () => { home(); scrollTo(0, 0); };
+$('back').onclick = () => { const d = G?.du && !G.done && G.du; home(); scrollTo(0, 0); if (d) terms(d); }; // un duel ne se met pas en pause : on propose de reprendre ou d'abandonner
 $('undo').onclick = () => { calm(); const h = G.hist.pop(); if (h) { [sel, G.val, G.note] = h; say(); draw(); save(); } };
 $('erase').onclick = () => play(0);
 $('notes').onclick = () => { noting = !noting; draw(); };
