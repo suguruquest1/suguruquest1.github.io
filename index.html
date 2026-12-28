@@ -5,7 +5,7 @@
 <meta name="description" content="Le jeu de chiffres Suguru en couleurs : quatre niveaux, une grille du jour et des indices qui expliquent. Gratuit, sans pub, sans compte.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#7fd9d0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#06343c" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest?v=261228b"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261228b"><link rel="apple-touch-icon" href="images/icone-180.png?v=261228b">
+<link rel="manifest" href="manifest.webmanifest?v=261228c"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261228c"><link rel="apple-touch-icon" href="images/icone-180.png?v=261228c">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suguru Quest"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website"><meta property="og:title" content="Suguru Quest"><meta property="og:description" content="Le jeu de chiffres en couleurs. Gratuit, sans pub, sans compte."><meta property="og:url" content="https://suguruquest1.github.io/"><meta property="og:image" content="https://suguruquest1.github.io/images/apercu.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,7 +13,7 @@
 @font-face{font-family:Droit;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMoAA8AAAAABngAAALOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDKgcgGw4FQC4KbGPi2DCLmyuDTV8Hz0jbp4d4+O/od9+b+euCLat1PNt0o1W4LLBOBFmcFScSFgcyP9nlvw3ETarzIiLnoLlA7uLyqhQl6DJd8gUC8vbbkl0YWZjVBSWSZF2ejicZpJ7FpeQxdXH+D91MC7QNchZBqGtQQkuzoosOOAysgNY2qF+09QEf6NWbLwU5d/2tRzoBgTEghdAVAkMbPBBzfGouGKnQAgJDR0R0GZ+z29vqleBxVjWqwYM9BTV+ZyHok3VFgYsisQEb8sGExR1fj+kAXyZn5b2NqG94AAE5xG/YoSuEvsAagQ06l0TaSOghBUTOBwAkCtZ0Bdb0HAN9fYlzcc5aU+w41D7bBg23K7qKqiPE3wz0wBQTvABvAFRAEVIqssvG43Ed98fg6pPnQxzK/b2JRWfyCqNyRK6IvlsTsxj1hk0Tk1FnZmzioSjjuc01yaTmmeRnX66XRN+V6cQFlHNzwCzx4F8H4D8FhIbxzw8MCyhX++Xof/uX1lfmUfy8iuCBH66Mms/fDTUZ/MUt53p98P9D0mvpYXZ1cnX2dSnMt405f0W7ni1xbThvVrs8KslzCfxxjzse1cPjdFPUNIc3o0fdETFNiWDiuTj+PqddX9ECCMTTJAjNbK+wDP2MdMsf/JxMDwJ+b9LXYQVl0X1DV4LgIznl2Me8U4BgQUn3kCRuspU0v0Kg55AuCNgaeKQrmgHeQQTC0DtIUx9o2UGrgI47h0hXeFGNw8ZJxcA8cMTANNrUk5GQakRi0VgsUi4phJRHrRrWRK0WUouUqR4mh9ScW47SpJEUVq8BiVNvqZFGg2AUioSM09SkmkgNTJUfwzAJJUQMU4PTgEq+leCKlessZ0MkmihVqZcPqS2rcEskhkgAGiOEhFgjDFNqUIImEkSEFUikFtLMD58EUosVJECQWmUKoHf5qRyIikw0TKmWLtDoGQAAAA==) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 @font-face{font-family:Droit;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAL0AA8AAAAABmAAAAKdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDFAcgG/gEERWczwh+JNixkN9hNHig+WcPnked9r4ku47stD0ixAkQp2w3KwAW9Oy268lZ4xpuAAVTcL6brx1oFMhZBIknNJb2EliaFZ1doGFgBbS0DOam+t++2Dd3tYmP1DTrHMlLaQACRACAQhB8BAEs2cmJ1G/YvD0BBsA5AEAAS3FKorn70vebMnY4OYf3GT+SnDuAYqNeqet4oJaqzkAzH0d6UlY6YZiaDbes0xJ2U5eH+qcLMQnJCQiAqqYSQG40ghAgQHoEyI6aNGjweDGAQgDEqusAKEAD6dEIkB5DZSAgQAF1acBD5xpxz+FuuRuQAJUCH43BQxDnSAEgCYBkIA4sAQ4BAAYA0AgKhUali8WiyERBpJQZV+q1l9mvXtlkL75M1d7F9VTmPLGRhDnnprWhl0JEvEeikKlhexsHdrAd0emlL2TOy3DZc2Y/iyvKcut/XWek31FGl67UsUqNSj1HVmyXLuEGV707lirWoXfVmb+jEtkKFepZgZW/8tsCOTcW+kfDxI7DT+af3Xh2/svDw+j06Z78O37oCUrIXu/J202HDi0b1Mv6DxFPc5UrUPZuiaJ3ypa9U7TEXROh823JtO/J2kNPjh8CAAHk3IQM8Y+2V0r1/4HW/wC+1lo5H+Bv++V1GoJup78j+CgABP5J0+MoIncAgrG17k5DMXRWGtavCJBEATQAgpbFGItGTAw4CREULCehIuAyrjFuBHp05DbmC00MkWTUxZ5bWj0A5kMZ+kENsijLsA9cOGRfbLK/+4d1iZH7q2Ha1AGWFZBBXeeVLQh+SOY1X/6HKfx1RD9xPczqSmhuk9RCOKbOvJYg6uiCamiYgcQbouT4Xo2YVDeRt3jZ5P9uqzG++5ctw/o/Tu5b9Ilhc9tl) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 </style>
-<link rel="stylesheet" href="polices.css?v=261228b">
+<link rel="stylesheet" href="polices.css?v=261228c">
 <script>if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { document.documentElement.classList.add('intro'); setTimeout(() => document.documentElement.classList.remove('intro'), 6000); }</script>
 <style>
 :root{color-scheme:light;--p:#08303a;--sea:#7fd9d0;--deep:#5cc7c0;--ink:#08303a;--key:#f6fffd;--keyside:#3ba7a3;--on:#08303a;--onink:#f6fffd;--err:#a80036;--line:#d3ece8}
@@ -194,7 +194,8 @@ h1{font:700 21px/1 Droit,Unbounded,system-ui,sans-serif;margin:0;letter-spacing:
 #time{font:600 15px/1 Droit,Unbounded,system-ui,sans-serif;font-variant-numeric:tabular-nums;min-width:62px;text-align:right}
 #app .back{margin-left:-10px}
 #clock{position:relative;text-align:right;line-height:1.1}
-#errs{display:block;margin-left:auto;padding:0;color:var(--err);font-size:14px;font-weight:700;margin-top:3px}
+#errs{display:flex;align-items:center;gap:5px;position:relative;margin:3px 0 -6px auto;padding:5px 8px;border-radius:10px;color:var(--err);background:color-mix(in srgb,var(--err) 17%,transparent);font-size:14px;line-height:1.1;font-weight:700;white-space:nowrap}#errs[hidden]{display:none}#errs:after{content:'';position:absolute;inset:-10px -8px -12px -16px}
+#errs.jo{background:var(--err);color:var(--key)}#errs svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}#errs.ping{animation:ping 1s .5s ease-out 2}
 #pen{white-space:nowrap;z-index:2;position:absolute;right:0;top:-6px;background:var(--err);color:var(--key);border-radius:12px;padding:8px 11px;font:600 15px/1 Droit,Unbounded,system-ui,sans-serif;animation:pen 1.5s ease-out both}
 @keyframes pen{0%{transform:translateY(34px) scale(.7);opacity:0}18%{transform:translateY(34px) scale(1.12);opacity:1}30%,65%{transform:translateY(34px);opacity:1}100%{transform:none;opacity:0}}
 .cell.oops .num,.cell.oops .hl{animation:oops .45s}
@@ -225,7 +226,7 @@ h1{font:700 21px/1 Droit,Unbounded,system-ui,sans-serif;margin:0;letter-spacing:
 @keyframes pop{from{transform:scale(.4)}}
 .nt{font:700 28px Figtree,system-ui,sans-serif;fill:var(--p);text-anchor:middle;pointer-events:none}
 #msg[data-k]:not([data-k=""]){bottom:auto;top:-10px;transform:translateY(-100%);box-shadow:0 5px 0 var(--keyside),0 0 0 3px var(--sea)}#msg{position:absolute;left:0;right:0;bottom:-8px;min-height:70px;z-index:1;background:var(--key);border-radius:20px;padding:12px 14px;box-shadow:0 5px 0 var(--keyside);display:flex;gap:10px;align-items:center}
-#msg p{margin:0;flex:1;font-size:15px;line-height:1.3}
+#msg[data-j=on]{padding-block:6px}#msg[data-j=slim]{min-height:0;top:-7px!important;padding:3px 6px 3px 14px}#msg p{margin:0;text-wrap:balance;flex:1;font-size:15px;line-height:1.3}
 #msgno{width:36px;height:44px;margin:0 -8px 0 -4px;display:grid;place-items:center;flex:none}#msgno svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
 #ctl.why{min-height:128px;align-content:end}@media(min-height:740px){#ctl.why{min-height:200px}}#ctl.why>:not(#msg){display:none}#ctl.why #msg{position:static;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 10px;padding:14px 16px 16px;margin-bottom:4px}
 #ctl.why #msgk{grid-area:1/1/2/3;font-size:14px;font-weight:700;margin-bottom:3px}#ctl.why #msgt{grid-area:2/1/3/3;font-size:16px;text-wrap:pretty;align-self:center}#ctl.why #msgno{grid-area:1/3/3/4;margin:-6px -8px 0 0}#ctl.why #msgok{grid-area:3/2/4/4;margin-top:12px;min-height:48px;font-size:16px}#ctl.why #msgb{grid-area:3/1/4/2;margin-top:12px;min-height:48px;background:var(--line);display:grid;place-items:center}#ctl.why #msgb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#ctl.why #msgb[hidden]{display:none}#ctl.why #msgb[hidden]~#msgok{grid-column:1/4}#ctl.why #msgtry{grid-area:3/1/4/2;margin-top:12px;min-height:48px;font-size:16px;background:var(--line)}#ctl.why #msgtry:not([hidden])~#msgok{grid-column:2/4}
@@ -275,7 +276,7 @@ dialog p{margin:0 0 12px}
 .rule{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:center;margin-bottom:16px}
 .rule svg{width:100%;overflow:visible}.rule p{margin:0}
 #brief h2{outline:none}@media(max-width:340px){#brief .rule{grid-template-columns:88px minmax(0,1fr);gap:14px;margin-bottom:12px}#brief .again{margin-bottom:12px}}#brief .again{display:flex;gap:14px;align-items:center;background:var(--line);border-radius:16px;padding:10px 14px 10px 10px;margin:4px 0 18px}#brief .again p{margin:0;font-size:15px}#brief .again i{flex:0 0 44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--ink);color:var(--sea)}#brief .again svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ic.ping{animation:ping 1s .25s ease-out 2}@keyframes ping{0%{box-shadow:0 0 0 0 #ffcf5c}30%{transform:scale(1.14)}100%{box-shadow:0 0 0 18px #ffcf5c00}}@media(prefers-reduced-motion:reduce){.ic.ping{animation:none;outline:3px solid #ffcf5c}}
+.ic.ping{animation:ping 1s .25s ease-out 2}@keyframes ping{0%{box-shadow:0 0 0 0 #ffcf5c}30%{transform:scale(1.14)}100%{box-shadow:0 0 0 18px #ffcf5c00}}@media(prefers-reduced-motion:reduce){#errs.ping{animation:none}.ic.ping{animation:none;outline:3px solid #ffcf5c}}
 #rules h3{font:600 17px/1.2 Droit,Unbounded,system-ui,sans-serif;letter-spacing:-.02em;margin:22px 0 4px}#aids{list-style:none;margin:0 0 14px;padding:0}#aids li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:center;padding:9px 0;line-height:1.3;font-size:15px}#aids li+li{border-top:2px solid var(--line)}#aids b{display:block;font-size:16px}
 #aids svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#aids .f{fill:currentColor;fill-opacity:.35}#aids .bold{font:700 21px Droit,Unbounded,system-ui,sans-serif;fill:currentColor;stroke:none;text-anchor:middle}
 .set{border-top:2px solid var(--line);padding:14px 0}.set>b{display:block}.set>span{display:block;font-size:15px;line-height:1.3}
@@ -398,15 +399,15 @@ textarea::placeholder,#nick::placeholder{color:inherit;opacity:.68}.sub{display:
 <div id="bar" role="alert" hidden><p></p><button></button></div>
 <style>@media(max-width:350px){#home h1{font-size:18px}#home #daily b,#home #versus b{font-size:15px;-webkit-hyphens:auto;hyphens:auto}.seg button{font-size:13px}#tools .tool{font-size:11px;letter-spacing:-.02em}}</style>
 <script>window.NUAGE = {"u":"https://ukrgxndkbqnexzgqzwsp.supabase.co","k":"sb_publishable_Tw-AU-JO6Cd-9pHxuS609Q_qDGTQaM2"};</script>
-<script src="site.js?v=261228b"></script>
-<script src="engine.js?v=261228b"></script>
-<script src="grilles.js?v=261228b"></script>
-<script src="langues.js?v=261228b"></script>
+<script src="site.js?v=261228c"></script>
+<script src="engine.js?v=261228c"></script>
+<script src="grilles.js?v=261228c"></script>
+<script src="langues.js?v=261228c"></script>
 <script>
 {
 const $ = i => document.getElementById(i), KEY = 'tectonic-v2';
 // À changer à chaque mise à jour, et l'adresse qui reçoit les avis (vide : le joueur partage ou copie son message)
-const VERSION = '1.0 (261228b)', ADRESSE = 'suguruquest1@gmail.com';
+const VERSION = '1.0 (261228c)', ADRESSE = 'suguruquest1@gmail.com';
 const DIRECT = !!window.ENVOI_DIRECT; // l'app iPhone (FeedbackSender) et le site hébergé (site.js) savent envoyer l'avis eux-mêmes
 const SITE = !!window.SITE; // jeu servi à sa propre adresse, voir build_site.py
 // Dans l'app iPhone, la page parle au téléphone (sauvegarde, vibrations, partage) ; sur le web, APP est null
@@ -674,9 +675,9 @@ function ledger(target) {
   let bal = 0, jok = 0; for (const [, g, j] of ev.sort((a, b) => a[0] - b[0])) { bal = Math.max(0, Math.min(CAP, bal + g)); jok = Math.max(0, Math.min(JCAP, jok + j)); }
   return { bal, jok, got, high, pts, n: s.n, due: all.filter(w => (w.lg > 0 || w.lj > 0 || w.lp) && (!w.on || w.i > s.n - KEEP)).reverse(), done: Object.keys(got).length, ...level(s.xp) };
 }
-let bank = 0, jokers = 0, lastEv = 0;
+let bank = 0, jokers = 0, stash = 0, lastEv = 0; // stash = jokers gagnés, pas encore collectés
 const stamp = p => Math.max(Date.now(), (p || 0) + 1), moment = () => lastEv = Math.max(Date.now(), lastEv + 1); // reculer l'horloge du téléphone n'annule ni une sauvegarde ni une dépense
-const purse = () => { const l = ledger(); bank = l.bal; jokers = l.jok; };
+const purse = () => { const l = ledger(); bank = l.bal; jokers = l.jok; stash = l.due.reduce((n, w) => n + w.lj, 0); };
 // Collecte : ce qui ne tient pas dans la cagnotte reste à collecter
 function claim(list) {
   const l = ledger(); let g = CAP - l.bal, j = JCAP - l.jok, G1 = 0, J1 = 0, P1 = 0;
@@ -1251,7 +1252,16 @@ function celebrate(L) {
   $('lg').innerHTML = prize(gift(L.L).g, gift(L.L).j) + tx`à collecter`; $('lvl').showModal(); fireworks();
 }
 // Joker : retire la dernière erreur comptée et rend le temps perdu
-function offer() { if (!G.done && !strict(G) && jokers && faults()) say(tx`Annuler la dernière erreur ? Il te reste ${plural(jokers, 'joker')}.`, tx`Joker`, joker); }
+// La proposition reste affichée même si on touche la grille ou un chiffre ; ensuite, le nombre d'erreurs sous le chrono la rouvre à tout moment.
+// Elle se pose entre la grille et les chiffres s'il y a la place (fine si c'est serré), sinon sur les outils, et moins longtemps.
+let offerT = 0; const stay = () => !$('msg').hidden && !!$('msg').dataset.j && Date.now() < offerT;
+const chink = () => $('pad').getBoundingClientRect().top - Math.max(...[...document.querySelectorAll('#board .hit')].map(e => e.getBoundingClientRect().bottom));
+function offer(auto) {
+  if (G.done || !faults()) return; const own = strict(G), n = own ? 0 : jokers, w = own ? 0 : stash, h = chink(), slim = h >= 57 && h < 84, put = (t, ok, fn) => { say(t, ok, fn, false, h >= 84 || slim && fn !== shut ? 'joker' : ''); if (fn !== shut) $('msg').dataset.j = slim ? 'slim' : 'on'; }, shut = () => say();
+  if (!n && !w) return auto === true ? 0 : put(own ? tx`Pas de joker ici : tout le monde joue avec les mêmes règles.` : tx`Tu n’as pas de joker pour l’instant. Tu en gagnes en montant de niveau.`, tx`OK`, shut);
+  offerT = Date.now() + (h >= 57 ? 15e3 : 7e3); if (auto === true) { $('errs').classList.remove('ping'); void $('errs').offsetWidth; $('errs').classList.add('ping'); }
+  put(slim ? tx`Annuler l’erreur ?` : n ? tx`Annuler l’erreur ? Il te reste ${plural(n, 'joker')}.` : tx`Annuler l’erreur ? Un joker t’attend dans tes gains.`, tx`Joker`, n ? joker : () => { claim(ledger().due.filter(w => w.lj > 0).map(w => w.id + (w.on || ''))); purse(); joker(); });
+}
 function joker() {
   purse(); if (!jokers || !faults()) return say();
   const m = G.bad.pop(), i = m / 10 | 0; G.jt.push(moment()); G.show = G.show.filter(t => t !== m); if (G.val[i] && mark(i) === m) { G.val[i] = 0; sel = i; }
@@ -1313,12 +1323,12 @@ function draw(pop = -1) {
   $('undo').disabled = G.done || !G.hist.length; $('hint').disabled = G.done; const free = !G.done && again() && !G.val.some((_, i) => red(i)); $('hintn').textContent = !free ? tx`Indice` : hold ? tx`Expliquer` : tx`Revoir`; // indice déjà payé : on le dit, sans compteur
   $('left').textContent = free ? '' : left() || spare() || (strict(G) ? 0 : '+'); $('left').className = !left() && spare() ? 'pot' : ''; $('hint').setAttribute('aria-label', free ? tx`Relire l’explication du dernier indice, gratuit` : left() || strict(G) ? tx`Indice, reste ${left()}` : spare() ? tx`Indice, ${bank} en cagnotte` : tx`Plus d’indices`);
   $('time').hidden = !cfg.clock && !G.du;
-  $('errs').hidden = !faults(); $('errs').textContent = plural(faults(), 'erreur') + (jokers && !strict(G) ? ' ›' : ''); $('errs').disabled = !jokers || strict(G);
+  $('errs').hidden = !faults(); { const jo = !strict(G) && !G.done && jokers + stash > 0, t = plural(faults(), 'erreur'); $('errs').className = $('errs').className.includes('ping') && jo ? 'jo ping' : jo ? 'jo' : ''; $('errs').innerHTML = (jo ? JOK : '') + t; $('errs').setAttribute('aria-label', jo ? tx`${t}, utiliser un joker` : t); $('errs').disabled = G.done; }
   $('erase').disabled = G.done || sel < 0 || !!G.giv[sel] || !(G.val[sel] || G.note[sel]);
   $('notes').setAttribute('aria-pressed', noting); $('time').textContent = fmt(G.sec);
 }
 const hush = k => { if ($('msg').hidden || $('msg').dataset.k !== k) say(); }; // une explication de bouton reste lisible pendant qu'on s'en sert
-function say(t, ok, fn, why, k = '') { $('msg').hidden = !t; $('msg').dataset.k = k; $('ctl').classList.toggle('why', !!why); $('msgk').hidden = $('msgb').hidden = $('msgtry').hidden = true; if (!t) { tip = null; return; } $('msgt').textContent = t.replace(/ ([?!:])/g, '\u00a0$1'); $('msgok').textContent = ok; $('msgok').onclick = fn; }
+function say(t, ok, fn, why, k = '') { $('msg').hidden = !t; $('msg').dataset.k = k; $('msg').dataset.j = ''; $('ctl').classList.toggle('why', !!why); $('msgk').hidden = $('msgb').hidden = $('msgtry').hidden = true; if (!t) { tip = null; return; } $('msgt').textContent = t.replace(/ ([?!:])/g, '\u00a0$1'); $('msgok').textContent = ok; $('msgok').onclick = fn; }
 function play(n) {
   if (G.done) return;
   if (sel < 0) return say(tx`Touche d’abord une case de la grille.`, tx`OK`, () => { say(); draw(); });
@@ -1333,7 +1343,7 @@ function play(n) {
     G.val[sel] = n; G.note[sel] = 0; pop = sel;
     if (!live() || !wrong(sel)) geo.peers[sel].forEach(j => G.note[j] &= ~(1 << n)); else charge([sel]);
   }
-  vibre(pop < 0 ? 'choix' : red(pop) ? 'erreur' : 'leger'); noting && n ? hush('notes') : say(); draw(pop); if (!G.val.includes(0) && !G.val.some((_, i) => wrong(i))) win(); else { if (!G.val.includes(0)) check(); save(); if (live() && faults() > had) offer(); }
+  vibre(pop < 0 ? 'choix' : red(pop) ? 'erreur' : 'leger'); stay() || (noting && n ? hush('notes') : say()); draw(pop); if (!G.val.includes(0) && !G.val.some((_, i) => wrong(i))) win(); else { if (!G.val.includes(0)) check(); save(); if (live() && faults() > had) offer(true); }
 }
 // Pénalité ; la même erreur n'est comptée qu'une fois par grille
 function charge(cells) {
@@ -1343,7 +1353,7 @@ function charge(cells) {
 }
 function check() { // grille remplie mais fausse
   const w = G.val.map((_, i) => i).filter(wrong); if (!w.length || live()) return; charge(w); draw();
-  if (w.every(red)) return; say(w.length > 1 ? tx`Presque : ${w.length} chiffres sont faux.` : tx`Presque : un chiffre est faux.`, tx`Montrer`, () => { G.show.push(...w.map(mark)); say(); draw(); save(); offer(); });
+  if (w.every(red)) return; say(w.length > 1 ? tx`Presque : ${w.length} chiffres sont faux.` : tx`Presque : un chiffre est faux.`, tx`Montrer`, () => { G.show.push(...w.map(mark)); say(); draw(); save(); offer(true); });
 }
 function win() {
   if (G.du) race(); const old = best(G.level), was = ledger(), shut = Object.keys(GATES).filter(l => !isOpen(l)); G.done = true; G.hist = []; sel = -1; calm(); draw(); $('board').classList.add('win'); vibre('succes');
@@ -1406,7 +1416,7 @@ function step(k) {
   say(reason(h.views[k], n === 1), end ? tx`Placer` : tx`Suite`, () => { if (end) return lay(h); vibre('choix'); step(k + 1); }, true);
   $('msgk').hidden = n < 2; $('msgk').textContent = tx`Étape ${k + 1} sur ${n}`; $('msgb').hidden = !k; $('msgb').onclick = () => { vibre('choix'); step(k - 1); }; draw();
 }
-function pick(i, focus) { vibre('choix'); sel = i; say(); draw(); if (focus) document.querySelector(`#board [data-i="${i}"]`).focus(); }
+function pick(i, focus) { vibre('choix'); sel = i; stay() || say(); draw(); if (focus) document.querySelector(`#board [data-i="${i}"]`).focus(); }
 
 // Textes fixes de la page : relevés une fois en français, réécrits à chaque changement de langue
 const FIXED = [];
@@ -1718,9 +1728,9 @@ $('avmail').onclick = e => { if (empty()) return e.preventDefault(); $('avmail')
 $('avis').addEventListener('close', () => { if (!gone) return; gone = false; av = { t: 'idee', n: 0 }; $('avt').value = ''; try { localStorage.removeItem(DRAFT); } catch {} });
 $('torules').onclick = () => { $('prefs').close(); $('rules').showModal(); };
 $('back').onclick = () => { const d = G?.du && !G.done && G.du; home(); scrollTo(0, 0); if (d) terms(d); }; // un duel ne se met pas en pause : on propose de reprendre ou d'abandonner
-$('undo').onclick = () => { calm(); const h = G.hist.pop(); if (h) { [sel, G.val, G.note] = h; hush('undo'); draw(); save(); once('undo', tx`« Annuler » revient sur ton dernier coup. Touche encore pour remonter plus loin.`); } };
+$('undo').onclick = () => { calm(); const h = G.hist.pop(); if (h) { [sel, G.val, G.note] = h; stay() || hush('undo'); draw(); save(); once('undo', tx`« Annuler » revient sur ton dernier coup. Touche encore pour remonter plus loin.`); } };
 $('erase').onclick = () => { play(0); once('erase', tx`« Vider la case » retire le chiffre ou les notes de la case choisie, même anciens.`); };
-$('notes').onclick = () => { noting = !noting; draw(); if (noting) once('notes', tx`Touche tous les chiffres possibles pour une case : ils s’écrivent en petit. Touche encore « Notes » pour poser le bon.`); else if (!tip) say(); };
+$('notes').onclick = () => { noting = !noting; draw(); if (noting) once('notes', tx`Touche tous les chiffres possibles pour une case : ils s’écrivent en petit. Touche encore « Notes » pour poser le bon.`); else if (!tip && !stay()) say(); };
 function once(k, t) { if (!G || G.done || items['vu' + k]) return; items['vu' + k] = { k: 't', upd: stamp() }; store(); push(); say(t, tx`OK`, () => { say(); draw(); }, false, k); } // expliqué une seule fois, sans arrêter la partie
 function aids() { // dans les règles : ce que fait chaque bouton de la partie
   const pic = k => $(k).querySelector('svg').outerHTML; $('aids').innerHTML = [[`<svg viewBox="0 0 24 24"><text class="bold" x="12" y="19.500">5</text></svg>`, tx`Chiffres en gras`, tx`Donnés par le jeu, ils ne changent pas. Les tiens sont plus fins.`], [`<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2.500"/><rect x="13" y="3" width="8" height="8" rx="2.500" class="f"/><rect x="3" y="13" width="8" height="8" rx="2.500" class="f"/><rect x="13" y="13" width="8" height="8" rx="2.500" class="f"/></svg>`, tx`Cases éclairées`, tx`Autour de ta case, elles ne peuvent pas avoir le même chiffre.`],
