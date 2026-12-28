@@ -644,6 +644,8 @@ const TEXTES = {
   'C’est toi qui décides': ['It’s up to you', 'Du entscheidest', 'Tú decides', 'Decidi tu'],
   'Personne n’y apparaît sans l’avoir demandé. Touche « Participer » sous le classement, et retire-toi quand tu veux.': ['Nobody appears without asking to. Tap “Join” below the ranking, and leave whenever you like.', 'Niemand erscheint dort ungefragt. Tippe unter der Wertung auf „Mitmachen“ und steig aus, wann du willst.', 'Nadie aparece sin haberlo pedido. Toca «Participar» debajo de la clasificación y sal cuando quieras.', 'Nessuno appare senza averlo chiesto. Tocca «Partecipa» sotto la classifica ed esci quando vuoi.'],
   ', tu es {0}': [', you’re {0}', ', du bist auf Platz {0}', ', estás {0}', ', sei {0}'],
+  'À battre : {0}, par {1}': ['To beat: {0}, by {1}', 'Zu schlagen: {0} von {1}', 'A batir: {0}, de {1}', 'Da battere: {0}, di {1}'],
+  'Personne encore. Sois le premier !': ['Nobody yet. Be the first!', 'Noch niemand. Sei die Nummer 1!', 'Nadie todavía. ¡Estrena la lista!', 'Ancora nessuno. Apri tu la classifica!'],
   'Garde le jeu sur ton téléphone': ['Keep the game on your phone', 'Behalte das Spiel auf dem Handy', 'Guarda el juego en tu móvil', 'Tieni il gioco sul telefono'],
   'Il s’ouvre comme une application, même sans réseau.': ['It opens like an app, even offline.', 'Es öffnet sich wie eine App, auch offline.', 'Se abre como una aplicación, incluso sin conexión.', 'Si apre come un’app, anche senza rete.'],
   'Ajouter': ['Add', 'Hinzufügen', 'Añadir', 'Aggiungi'],
