@@ -5,7 +5,7 @@
 <meta name="description" content="Le jeu de chiffres Suguru en couleurs : quatre niveaux, une grille du jour et des indices qui expliquent. Gratuit, sans pub, sans compte.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#7fd9d0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#06343c" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest?v=261228e"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261228e"><link rel="apple-touch-icon" href="images/icone-180.png?v=261228e">
+<link rel="manifest" href="manifest.webmanifest?v=261228f"><link rel="icon" type="image/png" sizes="192x192" href="images/icone-192.png?v=261228f"><link rel="apple-touch-icon" href="images/icone-180.png?v=261228f">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Suguru Quest"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website"><meta property="og:title" content="Suguru Quest"><meta property="og:description" content="Le jeu de chiffres en couleurs. Gratuit, sans pub, sans compte."><meta property="og:url" content="https://suguruquest1.github.io/"><meta property="og:image" content="https://suguruquest1.github.io/images/apercu.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,7 +13,7 @@
 @font-face{font-family:Droit;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMoAA8AAAAABngAAALOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDKgcgGw4FQC4KbGPi2DCLmyuDTV8Hz0jbp4d4+O/od9+b+euCLat1PNt0o1W4LLBOBFmcFScSFgcyP9nlvw3ETarzIiLnoLlA7uLyqhQl6DJd8gUC8vbbkl0YWZjVBSWSZF2ejicZpJ7FpeQxdXH+D91MC7QNchZBqGtQQkuzoosOOAysgNY2qF+09QEf6NWbLwU5d/2tRzoBgTEghdAVAkMbPBBzfGouGKnQAgJDR0R0GZ+z29vqleBxVjWqwYM9BTV+ZyHok3VFgYsisQEb8sGExR1fj+kAXyZn5b2NqG94AAE5xG/YoSuEvsAagQ06l0TaSOghBUTOBwAkCtZ0Bdb0HAN9fYlzcc5aU+w41D7bBg23K7qKqiPE3wz0wBQTvABvAFRAEVIqssvG43Ed98fg6pPnQxzK/b2JRWfyCqNyRK6IvlsTsxj1hk0Tk1FnZmzioSjjuc01yaTmmeRnX66XRN+V6cQFlHNzwCzx4F8H4D8FhIbxzw8MCyhX++Xof/uX1lfmUfy8iuCBH66Mms/fDTUZ/MUt53p98P9D0mvpYXZ1cnX2dSnMt405f0W7ni1xbThvVrs8KslzCfxxjzse1cPjdFPUNIc3o0fdETFNiWDiuTj+PqddX9ECCMTTJAjNbK+wDP2MdMsf/JxMDwJ+b9LXYQVl0X1DV4LgIznl2Me8U4BgQUn3kCRuspU0v0Kg55AuCNgaeKQrmgHeQQTC0DtIUx9o2UGrgI47h0hXeFGNw8ZJxcA8cMTANNrUk5GQakRi0VgsUi4phJRHrRrWRK0WUouUqR4mh9ScW47SpJEUVq8BiVNvqZFGg2AUioSM09SkmkgNTJUfwzAJJUQMU4PTgEq+leCKlessZ0MkmihVqZcPqS2rcEskhkgAGiOEhFgjDFNqUIImEkSEFUikFtLMD58EUosVJECQWmUKoHf5qRyIikw0TKmWLtDoGQAAAA==) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 @font-face{font-family:Droit;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAL0AA8AAAAABmAAAAKdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmA/U1RBVCoATBEICoNIgnMBNgIkAxQLEAAEIAWDFAcgG/gEERWczwh+JNixkN9hNHig+WcPnked9r4ku47stD0ixAkQp2w3KwAW9Oy268lZ4xpuAAVTcL6brx1oFMhZBIknNJb2EliaFZ1doGFgBbS0DOam+t++2Dd3tYmP1DTrHMlLaQACRACAQhB8BAEs2cmJ1G/YvD0BBsA5AEAAS3FKorn70vebMnY4OYf3GT+SnDuAYqNeqet4oJaqzkAzH0d6UlY6YZiaDbes0xJ2U5eH+qcLMQnJCQiAqqYSQG40ghAgQHoEyI6aNGjweDGAQgDEqusAKEAD6dEIkB5DZSAgQAF1acBD5xpxz+FuuRuQAJUCH43BQxDnSAEgCYBkIA4sAQ4BAAYA0AgKhUali8WiyERBpJQZV+q1l9mvXtlkL75M1d7F9VTmPLGRhDnnprWhl0JEvEeikKlhexsHdrAd0emlL2TOy3DZc2Y/iyvKcut/XWek31FGl67UsUqNSj1HVmyXLuEGV707lirWoXfVmb+jEtkKFepZgZW/8tsCOTcW+kfDxI7DT+af3Xh2/svDw+j06Z78O37oCUrIXu/J202HDi0b1Mv6DxFPc5UrUPZuiaJ3ypa9U7TEXROh823JtO/J2kNPjh8CAAHk3IQM8Y+2V0r1/4HW/wC+1lo5H+Bv++V1GoJup78j+CgABP5J0+MoIncAgrG17k5DMXRWGtavCJBEATQAgpbFGItGTAw4CREULCehIuAyrjFuBHp05DbmC00MkWTUxZ5bWj0A5kMZ+kENsijLsA9cOGRfbLK/+4d1iZH7q2Ha1AGWFZBBXeeVLQh+SOY1X/6HKfx1RD9xPczqSmhuk9RCOKbOvJYg6uiCamiYgcQbouT4Xo2YVDeRt3jZ5P9uqzG++5ctw/o/Tu5b9Ilhc9tl) format('woff2');unicode-range:U+42,U+45,U+C8-CB}
 </style>
-<link rel="stylesheet" href="polices.css?v=261228e">
+<link rel="stylesheet" href="polices.css?v=261228f">
 <script>if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { document.documentElement.classList.add('intro'); setTimeout(() => document.documentElement.classList.remove('intro'), 6000); }</script>
 <style>
 :root{color-scheme:light;--p:#08303a;--sea:#7fd9d0;--deep:#5cc7c0;--ink:#08303a;--key:#f6fffd;--keyside:#3ba7a3;--on:#08303a;--onink:#f6fffd;--err:#a80036;--line:#d3ece8}
@@ -129,6 +129,8 @@ h1{font:700 21px/1 Droit,Unbounded,system-ui,sans-serif;margin:0;letter-spacing:
 <main id="feats" hidden>
 <style>
 #feats{min-height:100%;padding-bottom:36px}#feats header{padding:12px 0 8px}#feats h1{font-size:19px}#feats .back{margin-left:-10px}
+:is(#feats,#rank),:is(#feats,#rank) input{touch-action:pan-y pinch-zoom}:is(#feats,#rank)>.in>header{position:sticky;top:var(--st,0px);z-index:4}:is(#feats,#rank)>.in>header::before{content:'';position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:var(--sea);box-shadow:0 3px 0 var(--deep);opacity:0;transition:opacity .15s}.down :is(#feats,#rank)>.in>header::before{opacity:1}
+#feats :is(section,details,.panel,#duew),#mom{scroll-margin-top:72px}#home.dock{animation:dock .24s ease-out}@keyframes dock{0%{transform:translateX(-22%);opacity:.2}}
 #feats h2{font:600 17px/1.2 Droit,Unbounded,system-ui,sans-serif;letter-spacing:-.02em;margin:28px 0 12px}#feats .panel{margin-top:32px}#feats .panel h2{margin:0 0 10px}
 #mag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;align-items:center;margin:6px 0 0}#mag p{margin:0}#mag .lv p{margin-top:5px;font-size:15px}
 .face{display:grid;place-items:center;border-radius:50%;background:var(--c);color:var(--p);font:700 40px/1 Droit,Unbounded,system-ui,sans-serif;letter-spacing:-.05em;box-shadow:0 8px 0 var(--s),inset 0 0 0 3px #ffffff80}#mag .face{width:92px;height:92px}.face{margin-bottom:9px}#prog .face{margin:0;width:38px;height:38px;font-size:17px;box-shadow:inset 0 0 0 2px #ffffff80}
@@ -399,15 +401,15 @@ textarea::placeholder,#nick::placeholder{color:inherit;opacity:.68}.sub{display:
 <div id="bar" role="alert" hidden><p></p><button></button></div>
 <style>@media(max-width:350px){#home h1{font-size:18px}#home #daily b,#home #versus b{font-size:15px;-webkit-hyphens:auto;hyphens:auto}.seg button{font-size:13px}#tools .tool{font-size:11px;letter-spacing:-.02em}}</style>
 <script>window.NUAGE = {"u":"https://ukrgxndkbqnexzgqzwsp.supabase.co","k":"sb_publishable_Tw-AU-JO6Cd-9pHxuS609Q_qDGTQaM2"};</script>
-<script src="site.js?v=261228e"></script>
-<script src="engine.js?v=261228e"></script>
-<script src="grilles.js?v=261228e"></script>
-<script src="langues.js?v=261228e"></script>
+<script src="site.js?v=261228f"></script>
+<script src="engine.js?v=261228f"></script>
+<script src="grilles.js?v=261228f"></script>
+<script src="langues.js?v=261228f"></script>
 <script>
 {
 const $ = i => document.getElementById(i), KEY = 'tectonic-v2';
 // À changer à chaque mise à jour, et l'adresse qui reçoit les avis (vide : le joueur partage ou copie son message)
-const VERSION = '1.0 (261228e)', ADRESSE = 'suguruquest1@gmail.com';
+const VERSION = '1.0 (261228f)', ADRESSE = 'suguruquest1@gmail.com';
 const DIRECT = !!window.ENVOI_DIRECT; // l'app iPhone (FeedbackSender) et le site hébergé (site.js) savent envoyer l'avis eux-mêmes
 const SITE = !!window.SITE; // jeu servi à sa propre adresse, voir build_site.py
 // Dans l'app iPhone, la page parle au téléphone (sauvegarde, vibrations, partage) ; sur le web, APP est null
@@ -620,8 +622,33 @@ function diary() { // mes dernières grilles du jour, affichées dans l'app
   const l = Object.values(items).filter(o => o.k === 'r' && o.day).sort((a, b) => b.day - a.day).slice(0, 14);
   return l.length ? `<h2 style="margin-top:24px">${tx`Mes dernières grilles du jour`}</h2><ol class="days">${l.map(o => `<li><span>${when(o.day, { day: 'numeric', month: 'long' })}</span><span>${o.e || o.h ? [o.e && plural(o.e, 'erreur'), o.h && plural(o.h, 'indice')].filter(Boolean).join(', ') : tx`parfaite`}</span><b>${fmt(o.s)}</b></li>`).join('')}</ol>` : '';
 }
+// Profil et classement : la flèche, un glissement vers la droite ou le geste retour du navigateur ramènent à l'accueil
+const shore = () => ['feats', 'rank'].map($).find(e => !e.hidden);
+const ashore = () => { if (SITE && !APP && !history.state?.p) { history.scrollRestoration = 'manual'; history.pushState({ p: 1 }, ''); } };
+let going = false; // un seul retour à la fois : deux touches rapides ne doivent pas faire quitter le site
+const retreat = () => { home(); scrollTo(0, 0); if (SITE && !APP && !going && history.state?.p) { going = true; history.back(); } };
+addEventListener('popstate', () => { if (going) { going = false; return shore() && ashore(); } if (G || !$('home').hidden) return; const d = document.querySelector('dialog[open]'); if (d) { history.pushState({ p: 1 }, ''); return d.close(); } home(); scrollTo(0, 0); });
+addEventListener('scroll', () => document.documentElement.classList.toggle('down', scrollY > 6), { passive: true });
+let drag = null; // glissement en cours
+function letgo(done) {
+  const { p, on } = drag; drag = null; if (!on) return; const w = still() ? 0 : 190;
+  p.style.transition = w ? `transform ${w}ms ease-out` : ''; p.style.transform = done ? 'translateX(100%)' : 'translateX(0)';
+  setTimeout(() => { p.style.transition = p.style.transform = ''; if (!done) return; vibre('choix'); $('home').classList.add('dock'); setTimeout(() => $('home').classList.remove('dock'), 400); retreat(); }, w);
+}
+for (const p of [$('feats'), $('rank')]) {
+  p.addEventListener('touchstart', e => {
+    if (e.touches.length > 1) return drag && letgo(false); if (drag?.on) p.style.transform = ''; drag = null; const t = e.touches[0]; if (p.style.transition || !APP && t.clientX < 24 || e.target.closest('input,textarea') === document.activeElement) return; // tout au bord, le navigateur a son propre geste
+    for (let n = e.target; n && n !== p; n = n.parentElement) if (n.scrollLeft > 0) return; drag = { p, x: t.clientX, y: t.clientY, dx: 0, v: 0, at: e.timeStamp, on: false };
+  }, { passive: true });
+  p.addEventListener('touchmove', e => {
+    if (!drag) return; const t = e.touches[0], dx = t.clientX - drag.x, dy = Math.abs(t.clientY - drag.y);
+    if (!drag.on) { if (dy > 10 && dy > dx || dx < -10) return drag = null; if (dx < 10 || dx < dy * 1.5) return; drag.on = true; drag.x += 10; }
+    if (e.cancelable) e.preventDefault(); const x = Math.max(0, t.clientX - drag.x), ms = Math.max(1, e.timeStamp - drag.at); drag.v = drag.v * .4 + (x - drag.dx) / ms * .6; drag.dx = x; drag.at = e.timeStamp; p.style.transform = `translateX(${x}px)`;
+  }, { passive: false });
+  p.addEventListener('touchend', () => drag && letgo(drag.dx > innerWidth * .33 || drag.dx > 30 && drag.v > .35)); p.addEventListener('touchcancel', () => drag && letgo(false));
+}
 function ranking(stay) {
-  if (stay !== true) { ago = 0; for (const v of ['home', 'feats', 'app']) $(v).hidden = true; $('rank').hidden = false; scrollTo(0, 0); sync(); }
+  if (stay !== true) { ago = 0; for (const v of ['home', 'feats', 'app']) $(v).hidden = true; $('rank').hidden = false; scrollTo(0, 0); ashore(); sync(); }
   const d = utc(ago), T = table(d), o = items['j' + d], p = place(d), N = crowd(d), would = EN_LIGNE && scores && N && cfg.board !== 1 && o?.k === 'r' && o.rk !== 0 ? T.filter(q => q.s <= o.s).length + 1 : 0;
   document.querySelectorAll('[data-ago]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.ago === ago));
   $('rsub').textContent = when(d, { weekday: 'long', day: 'numeric', month: 'long' }) + (solo ? '' : scores ? N ? `, ${plural(N, 'joueur')}` + (p ? tx`, tu es ${nth(p)}` : '') : tx`, personne pour l’instant` : scores === null ? tx`, chargement…` : tx`, classement indisponible pour l’instant`);
@@ -834,7 +861,7 @@ const best = l => Math.min(...Object.values(items).filter(o => o.k === 'r' && o.
 let more = false; // liste complète des gains
 function feats(stay) {
   if (stay !== true) more = false;
-  const L = ledger(), n = L.due.length, room = L.due.some(w => w.lp || w.lg && L.bal < CAP || w.lj && L.jok < JCAP); $('home').hidden = true; $('feats').hidden = false; if (stay !== true) { scrollTo(0, 0); $('mmsg').textContent = ''; }
+  const L = ledger(), n = L.due.length, room = L.due.some(w => w.lp || w.lg && L.bal < CAP || w.lj && L.jok < JCAP); $('home').hidden = true; $('feats').hidden = false; if (stay !== true) { scrollTo(0, 0); ashore(); $('mmsg').textContent = ''; }
   const me = alias(), first = Math.min(...Object.values(items).filter(o => o.k === 'r' && !o.re).map(o => o.t));
   $('mag').innerHTML = `<button id="edit" data-me aria-label="${tx`Modifier mon profil`}">${face(L)}<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.500L16.500 4a1.500 1.500 0 0 1 2.200 0l1.300 1.300a1.500 1.500 0 0 1 0 2.200L8.500 19z"/></svg></i></button><div><h2>${me ? esc(me) : tx`Choisis ton pseudo`}</h2><p>${tx`Niveau ${L.L}`}, ${title(L.L)}</p>${L.n ? `<p class="sub">${tx`${plural(L.n, 'grille')} depuis le ${new Date(first).toLocaleDateString(LOC[LG], { day: 'numeric', month: 'long' })}`}</p>` : ''}${me ? '' : `<button class="go" data-me>${tx`Créer mon profil`}</button>`}</div>
     <div class="lv"><span class="bar"><i style="width:${L.pct}%"></i></span><p>${tx`Encore ${plural(L.need - L.into, 'point')} avant le niveau ${L.L + 1}, ${title(L.L + 1)}.`} <span class="pz">${prize(gift(L.L + 1).g, gift(L.L + 1).j)}</span></p><button class="wide" id="topath">${tx`Voir tous les niveaux`}</button></div>`;
@@ -1455,7 +1482,7 @@ $('home').addEventListener('click', e => { const o = e.target.closest('[data-k]'
 $('wall').onscroll = fade; $('prog').onclick = feats; $('collect').onclick = () => { $('end').close(); home(); feats(); };
 $('feats').addEventListener('click', e => { const b = e.target.closest('[data-w],[data-all]'); const f = e.target.closest('[data-won]'); if (b) collect(b); else if (e.target.closest('[data-more]')) { more = true; feats(true); $('due').querySelectorAll('.won')[3]?.focus(); } else if (f) { vibre('choix'); won = f.dataset.won === '1'; wall(ledger(), true); $('wall').scrollTop = 0; fade(); $('walls').querySelector('[aria-pressed=true]').focus(); } else if (e.target.closest('[data-me]')) openMe(); });
 $('lok').onclick = () => $('lvl').close(); $('lvl').addEventListener('close', () => { if ($('lvl').className) { $('lvl').className = ''; $('lo').hidden = true; $('lok').textContent = tx`Continuer`; } if (rerun) return rerun = false; if (party.length) return party.shift()(); if (G?.done && !$('end').open) $('end').showModal(); });
-$('errs').onclick = offer; $('msgno').onclick = () => { say(); draw(); }; $('fback').onclick = () => { home(); scrollTo(0, 0); };
+$('errs').onclick = offer; $('msgno').onclick = () => { say(); draw(); }; $('fback').onclick = $('rback').onclick = () => retreat();
 document.querySelectorAll('.prefs').forEach(b => b.onclick = () => { prefs(); $('todoc').href = doc(0); $('ver').textContent = 'Suguru Quest ' + VERSION; $('prefs').showModal(); $('prefs').scrollTop = 0; });
 $('setl').onchange = e => { if (e.target.id === 'lang') { choose('lang', e.target.value); if (matchMedia('(hover:hover)').matches) $('lang').focus(); } };
 $('setl').onclick = e => { const b = e.target.closest('button'); if (!b) return; choose(b.dataset.o, OPTS[b.dataset.o][2].find(v => String(v[0]) === b.dataset.v)[0]); };
@@ -1747,7 +1774,7 @@ document.querySelectorAll('.rules').forEach(b => b.onclick = () => $('rules').sh
 $('totuto').onclick = () => { $('rules').close(); tuto(); };
 $('askok').onclick = () => { $('ask').close(); const o = items[drop]; if (o?.k === 'g') items[drop] = { k: 'x', upd: stamp(o.upd), pt: o.pt || [], jt: o.jt || [] }; store(); home(); push(); };
 $('again').onclick = () => { $('end').close(); if (G.du) { const d = G.du; home(); scrollTo(0, 0); verdict(d); if (!duel(d).best) invite(d); } else if (G.day) { home(); ranking(); } else begin(fresh || G.level); };
-$('daily').onclick = startDaily; $('dayrk').onclick = ranking; $('darank').onclick = () => { $('dayr').close(); ranking(); }; $('daygo').onclick = goDaily; $('rback').onclick = () => { home(); scrollTo(0, 0); };
+$('daily').onclick = startDaily; $('dayrk').onclick = ranking; $('darank').onclick = () => { $('dayr').close(); ranking(); }; $('daygo').onclick = goDaily; 
 $('rank').addEventListener('click', e => {
   const a = e.target.closest('[data-ago]'); if (a) { ago = +a.dataset.ago; $('nick')?.blur(); ranking(true); }
   const bo = e.target.closest('[data-board]'); if (bo) { choose('board', 0); ranking(true); }
@@ -1834,6 +1861,8 @@ $('brief').addEventListener('close', () => { const b = document.querySelector('.
 const gate = {};
 // Notes de mise à jour, la plus récente en tête : [couleur, dessin, titre, texte]. La pop-up montre une fois celles que le joueur n'a pas encore vues ; les réglages gardent tout.
 const NOTES = [
+  { n: 13, d: '2026-12-28', l: [
+    [5, 'M19 12H5M11 6l-6 6 6 6', 'Revenir d’un geste', 'Dans ton profil et dans le classement, glisse vers la droite pour revenir à l’accueil. La flèche reste aussi toujours affichée.']] },
   { n: 12, d: '2026-12-28', l: [
     [1, 'M9 18h6M10 21h4M8.500 15C6.500 13.500 5.500 11.700 5.500 9.500a6.500 6.500 0 0 1 13 0c0 2.200-1 4-3 5.500z', 'Un seul compteur d’indices', 'Après les premières grilles, les indices viennent de ta cagnotte. Si elle est vide, chaque grille t’en donne quand même 2, ou 3 en Extrême.'],
     [3, 'M6 21V4M6 5h11l-2.500 4L17 13H6', 'Un coup de main en Difficile', 'Sur tes trois premières grilles Difficile, « Indice » te montre d’abord où regarder.'],
