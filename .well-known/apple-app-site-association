@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["VZRA8SD6SV.com.suguruquest.app"],
+        "components": [
+          { "/": "/", "#": "duel*", "comment": "Seuls les liens de defi ouvrent l'app ; l'aide et le reste du site restent dans Safari" }
+        ]
+      }
+    ]
+  }
+}
